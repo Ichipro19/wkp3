@@ -1,0 +1,548 @@
+@charset "UTF-8";
+
+/* レジロール */
+
+nav#regiroll {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#regiroll li {
+	float: left;
+}
+nav#regiroll li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#regiroll li a:hover {
+	color: #FC0;
+}
+
+#regiroll p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#regiroll h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #FF6860;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#regiroll h3.subtitle {
+	font-weight: bold;
+	border-left: #FF6860 solid 10px;
+	padding: 4px 6px;
+	margin: 20px 0 4px 0;
+}
+#regiroll hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#regiroll .yellow-head {
+	margin-top: 20px;
+	margin-bottom: 20px;
+	font-size: 12px;
+}
+
+#regiroll .blue-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+	background: #BFE9EF;
+	padding: 10px 0;
+}
+#regiroll .p-info ul, #oa .p-info .p-list {
+	float: left;
+	margin: 0 0 10px 20px;
+	width: 480px;
+}
+#regiroll .p-info li {
+	border-bottom: #CCC solid 1px;
+	padding: 10px 0;
+	font-weight: bold;
+}
+#regiroll .p-info .Tright {
+	text-align: right;
+	font-weight: bold;
+	color: #E60019;
+}
+#regiroll .p-info .order a {
+	display: block;
+	width: 126px;
+	line-height: 26px;
+	padding-left: 1.5em;
+	font-size: 12px;
+	color: #FFF;
+	text-align: center;
+	text-decoration: none;
+	background: #FF931E url(../img/icon_order_arrow.png) 14% 50% no-repeat;
+	margin-left: auto;
+	margin-bottom: 30px;
+}
+#regiroll .p-info .order a:hover {
+	background: #FCAA59 url(../img/icon_order_arrow.png) 14% 50% no-repeat;
+}
+#regiroll .p-info .border {
+	border-top: #CCC solid 1px;
+}
+
+#regiroll .contact {
+	border-top: #333 solid 1px;
+	border-bottom: #333 solid 1px;
+	padding: 10px 6px;
+	margin-right: 10px;
+	float: left;
+}
+#regiroll .contact-btn a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#regiroll .contact-btn span {
+	padding: 0 0 0 0.5em;
+	font-weight: bold;
+}
+
+#regiroll .flow-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+}
+#regiroll .flow-head h4 {
+	background: #FCE4E3;
+	padding: 10px 0;
+	margin: 0 0 10px 0;
+}
+#regiroll .detail {
+	float: left;
+	margin: 0 0 30px 20px;
+	width: 480px;
+}
+#regiroll .detail p {
+	border-top: #CCC solid 1px;
+	padding: 10px 0;
+}
+#regiroll .detail a {
+	font-weight: bold;
+	color: #FF931E;
+	text-decoration: none;
+}
+#regiroll .detail a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+#regiroll img.icon {
+	padding-right: 0.5em;
+}
+
+#regiroll .attention {
+	width: 100%;
+	height: auto;
+	text-align: center;
+	padding: 12px;
+	font-size: 16px;
+	overflow: hidden;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#regiroll .attention img {
+	padding: 0 1em 0 0;
+	vertical-align: bottom;
+}
+
+#regiroll .go-cart {
+	text-align: center;
+	margin-top: 10px;
+}
+#regiroll .go-cart a {
+	text-decoration: none;
+	color: #FF931E;
+	font-weight: bold;
+}
+#regiroll .go-cart a:hover {
+	color: #363947;
+}
+
+#regiroll h3.order-type {
+	font-size: 16px;
+	background: #F2F2F2;
+	padding: 8px 0;
+	margin: 8px 0 0 0;
+}
+#regiroll .products {
+	overflow: hidden;
+	border-bottom: #CCC solid 1px;
+	margin: 10px 0;
+}
+#regiroll .products .details {
+	margin: 10px 0 0 0;
+	padding: 0 0 0 10px;
+}
+#regiroll .products .details p.p-name {
+	font-size: 16px;
+	font-weight: bold;
+}
+#regiroll .products .details p.sub-info {
+	margin-top: 0.5em;
+}
+#regiroll .products .add-cart {
+	text-align: right;
+	margin: 0 0 20px;
+}
+#regiroll .products .add-cart p.price {
+	font-size: 21px;
+	font-weight: bold;
+	color: #E60019;
+	padding-top: 10px;
+}
+#regiroll .products .add-cart p.price .pack {
+	font-size: 13px;
+	font-weight: bold;
+	color: #363947;
+}
+
+#regiroll .order-fax {
+	width: 100%;
+	height: auto;
+	overflow: hidden;
+	padding: 10px;
+	font-size: 24px;
+	color: #FF931E;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#regiroll .order-fax p.pdf {
+	float: left;
+	width: 50%;
+	text-align: center;
+}
+#regiroll .order-fax p.faxnm {
+	float: right;
+	width: 50%;
+	line-height: 1.2;
+	text-align: center;
+}
+#regiroll .order-fax a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+#regiroll .order-before {
+	width: 98%;
+	height: auto;
+	margin: 0 auto;
+	background: #F2F2F2;
+	padding: 10px;
+	overflow: hidden;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#regiroll .order-before .note {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#regiroll .order-before .contact-before {
+	background: #FFF;
+	overflow: hidden;
+	padding: 14px;
+}
+#regiroll .order-before .contact-before p.mailtel {
+	float: left;
+	margin-right: 20px;
+	text-align: center;
+}
+
+#regiroll .order-before .contact-before p.mailtel a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#regiroll .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#regiroll .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#regiroll .contact-btn {
+		text-align: center;
+	}
+	
+	#regiroll .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .f-allow {
+		display: none;
+	}
+	#regiroll .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#regiroll .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#regiroll .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#regiroll .products .details {
+		width: 66%;
+	}
+	
+	#regiroll br.none {
+		display: none;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	#regiroll .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#regiroll .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#regiroll .contact-btn {
+		text-align: center;
+	}
+	
+	#regiroll .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .f-allow {
+		display: none;
+	}
+	#regiroll .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#regiroll .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#regiroll .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#regiroll .products .details {
+		width: 66%;
+	}
+	
+	#regiroll .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#regiroll .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#regiroll br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#regiroll p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#regiroll .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#regiroll .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#regiroll .contact-btn {
+		text-align: center;
+	}
+	
+	#regiroll .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .f-allow {
+		display: none;
+	}
+	#regiroll .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#regiroll .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#regiroll .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#regiroll .products .details {
+		width: 66%;
+	}
+	
+	#regiroll .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#regiroll .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#regiroll br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	#regiroll p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#regiroll .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#regiroll .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#regiroll .contact-btn {
+		text-align: center;
+	}
+	
+	#regiroll .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#regiroll .f-allow {
+		display: none;
+	}
+	#regiroll .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#regiroll .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#regiroll .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#regiroll .products .details {
+		width: 66%;
+	}
+	#regiroll .products .details p.sub-info {
+		font-size: 12px;
+	}
+	
+	#regiroll .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#regiroll .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#regiroll br.none {
+		display: none;
+	}
+	
+	#regiroll .order-before .contact-before p.mailtel {
+	float: none;
+	margin-right: 0;
+	margin-bottom: 10px;
+	text-align: center;
+	}
+}
+
+

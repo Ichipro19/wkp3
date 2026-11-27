@@ -1,0 +1,646 @@
+@charset "UTF-8";
+
+/* 封筒印刷 */
+
+nav#futou {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#futou li {
+	float: left;
+}
+nav#futou li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#futou li a:hover {
+	color: #FC0;
+}
+
+#futou p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#futou h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #33BFDB;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#futou .yellow-head {
+	margin: 20px 0;
+	font-size: 12px;
+}
+
+#futou .p-left {
+	float: left;
+	clear: both;
+}
+#futou .p-right {
+	float: right;
+}
+#futou .products {
+	overflow: hidden;
+	font-size: 12px;
+	width: 48%;
+	height: 280px;
+	margin: 0 0 16px 0;
+	background: #FDFDF7;
+	border: #BFE9EF solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#futou .products h3 {
+	font-size: 14px;
+	font-weight: bold;
+	padding: 4px 10px;
+	background: #BFE9EF;
+}
+#futou .products .futou {
+	padding: 10px;
+	height: 100px;
+}
+#futou .products .sheets {
+	color: #FFF;
+	background: #33BFDB;
+	padding: 4px;
+}
+#futou .products .yen {
+	color: #E60019;
+	font-size: 16px;
+	font-weight: bold;
+}
+#futou .products .futou img {
+	float: left;
+	padding-right: 10px;
+}
+#futou .products .futou p {
+	float: left;
+}
+#futou .products .color {
+	clear: both;
+	padding: 10px;
+	height: 50px;
+}
+#futou .products .color img {
+	padding-right: 0.5em;
+}
+#futou .products .link {
+	padding: 10px;
+	overflow: hidden;
+}
+#futou .products .link img.left {
+	float: left;
+}
+#futou .products .link img.right {
+	float: right;
+}
+#futou .products .link a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)"
+}
+
+#futou .contact {
+	border-top: #333 solid 1px;
+	border-bottom: #333 solid 1px;
+	padding: 10px 6px;
+	margin-right: 10px;
+	float: left;
+}
+#futou .contact-btn a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#futou .contact-btn span {
+	padding: 0 0 0 0.5em;
+	font-weight: bold;
+}
+
+#futou .blue-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+	background: #BFE9EF;
+	padding: 10px 0;
+}
+#futou .p-info ul {
+	float: left;
+	margin: 0 0 10px 20px;
+	width: 480px;
+}
+#futou .p-info li {
+	border-top: #CCC solid 1px;
+	padding: 10px 0;
+	font-weight: bold;
+}
+#futou .p-info li img {
+	padding: 10px;
+}
+#futou .p-info .add {
+	font-weight: normal;
+	color: #666;
+}
+
+#futou .easy-order {
+	width: 100%;
+	height: auto;
+	padding: 10px;
+	font-size: 16px;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#futou .easy-order img {
+	float: left;
+	padding: 0 20px 0 6px;
+}
+#futou .easy-order span {
+	font-weight: bold;
+}
+
+#futou h3.subtitle {
+	font-weight: bold;
+	border-left: #33BFDB solid 10px;
+	padding: 4px 6px;
+	margin: 30px 0 4px 0;
+}
+#futou hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#futou .flow-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+}
+#futou .flow-head h4 {
+	background: #BFE9EF;
+	padding: 10px 0;
+	margin: 0 0 10px 0;
+}
+#futou .detail {
+	float: left;
+	margin: 0 0 30px 20px;
+	width: 480px;
+}
+#futou .detail p {
+	font-weight: bold;
+	border-top: #CCC solid 1px;
+	padding: 10px 0;
+}
+#futou img.icon {
+	padding-right: 1em;
+}
+#futou .send {
+	float: left;
+}
+#futou .detail a {
+	font-weight: bold;
+	color: #FF931E;
+	text-decoration: none;
+}
+#futou .detail a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+
+#futou table {
+	width: 100%;
+	height: auto;
+	border-collapse: collapse;
+	margin: 0 0 10px;
+}
+#futou table th {
+	width: 20%;
+	border: solid 2px #FF931E;
+	text-align: center;
+	vertical-align: middle;
+	font-weight: bold;
+}
+#futou table td {
+	width: 80%;
+	padding: 8px 10px 8px 20px;
+	border: solid 2px #FF931E;
+	font-weight: bold;
+}
+#futou table a {
+	font-weight: bold;
+	text-decoration: none;
+	color: #FF931E;
+}
+#futou table a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+#futou table td .mailfax {
+	width: 100%;
+	padding: 10px 0 0 0;
+}
+#futou table td .mailfax .faxnb {
+	font-size: 24px;
+	font-weight: bold;
+}
+#futou .mailfax a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+#futou .order-before {
+	width: 98%;
+	height: auto;
+	margin: 0 auto;
+	background: #F2F2F2;
+	padding: 10px;
+	overflow: hidden;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#futou .order-before .note {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#futou .order-before .contact-before {
+	background: #FFF;
+	overflow: hidden;
+	padding: 14px;
+}
+#futou .order-before .contact-before p.mailtel {
+	float: left;
+	margin-right: 20px;
+	text-align: center;
+}
+
+#futou .order-before .contact-before p.mailtel a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#futou .p-left,
+	#futou .p-right{
+		float: none;
+	}
+	#futou .products {
+		overflow: hidden;
+		font-size: 12px;
+		width: 100%;
+		height: auto;
+		margin: 0 0 16px 0;
+		background: #FDFDF7;
+		border: #BFE9EF solid 2px;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+		-o-box-sizing: border-box;
+		-ms-box-sizing: border-box;
+		box-sizing: border-box;
+	}
+	#futou .products .futou {
+		height: auto;
+	}
+	#futou .products .color {
+		height: auto;
+	}
+	#futou .products .link {
+		text-align: right;
+		
+	}
+	#futou .products .link img.left {
+		float: none;
+		text-align: right;
+		padding-right: 10px;
+	}
+
+	#futou .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#futou .contact-btn {
+		text-align: center;
+	}
+	
+	#futou .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#futou .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .f-allow {
+		display: none;
+	}
+	#futou .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	#futou .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#futou br.none {
+		display: none;
+	}
+	
+	#futou .detail {
+	float: none;
+	margin: 0 0 30px 0;
+	width: 100%;
+	}
+	
+
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	#futou .p-left,
+	#futou .p-right{
+		float: none;
+	}
+	#futou .products {
+		overflow: hidden;
+		font-size: 12px;
+		width: 100%;
+		height: auto;
+		margin: 0 0 16px 0;
+		background: #FDFDF7;
+		border: #BFE9EF solid 2px;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+		-o-box-sizing: border-box;
+		-ms-box-sizing: border-box;
+		box-sizing: border-box;
+	}
+	#futou .products .futou {
+		height: auto;
+	}
+	#futou .products .color {
+		height: auto;
+	}
+	#futou .products .link {
+		text-align: right;
+		
+	}
+	#futou .products .link img.left {
+		float: none;
+		text-align: right;
+		padding-right: 10px;
+	}
+	
+	#futou .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#futou .contact-btn {
+		text-align: center;
+	}
+	
+	#futou .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#futou br.none {
+		display: none;
+	}
+	
+	#futou .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .f-allow {
+		display: none;
+	}
+	#futou .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	#futou .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#futou p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#futou .p-left,
+	#futou .p-right{
+		float: none;
+	}
+	#futou .products {
+		overflow: hidden;
+		font-size: 12px;
+		width: 100%;
+		height: auto;
+		margin: 0 0 16px 0;
+		background: #FDFDF7;
+		border: #BFE9EF solid 2px;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+		-o-box-sizing: border-box;
+		-ms-box-sizing: border-box;
+		box-sizing: border-box;
+	}
+	#futou .products .futou {
+		height: auto;
+	}
+	#futou .products .color {
+		height: auto;
+	}
+	#futou .products .link {
+		text-align: right;
+		
+	}
+	#futou .products .link img.left {
+		float: none;
+		text-align: right;
+		padding-right: 10px;
+	}
+	
+	#futou .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#futou .contact-btn {
+		text-align: center;
+	}
+	
+	#futou .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#futou br.none {
+		display: none;
+	}
+	
+	#futou .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .f-allow {
+		display: none;
+	}
+	#futou .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	#futou .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+
+}
+
+@media only screen and (max-width:480px) {
+	#futou p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#futou .p-left,
+	#futou .p-right{
+		float: none;
+	}
+	#futou .products {
+		overflow: hidden;
+		font-size: 12px;
+		width: 100%;
+		height: auto;
+		margin: 0 0 16px 0;
+		background: #FDFDF7;
+		border: #BFE9EF solid 2px;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+		-o-box-sizing: border-box;
+		-ms-box-sizing: border-box;
+		box-sizing: border-box;
+	}
+	#futou .products .futou {
+		height: auto;
+	}
+	#futou .products .color {
+		height: auto;
+	}
+	#futou .products .link {
+		text-align: right;
+		
+	}
+	#futou .products .link img.left {
+		float: none;
+		text-align: right;
+		padding-right: 10px;
+	}
+	
+	#futou .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#futou .contact-btn {
+		text-align: center;
+	}
+	
+	#futou .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	#futou .p-info li img {
+		padding: 0;
+	}
+	
+	#futou br.none {
+		display: none;
+	}
+	
+	#futou .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#futou .f-allow {
+		display: none;
+	}
+	#futou .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	#futou .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#futou .order-before .contact-before p.mailtel {
+	float: none;
+	margin-right: 0;
+	margin-bottom: 10px;
+	text-align: center;
+	}
+}
+
+

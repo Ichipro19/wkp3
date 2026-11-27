@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #333; background: #fff; font: 13px/1.6 "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Meiryo, sans-serif; }
+a { color: #333; }
+a:hover { color: #bb272d; }
+.admin-header { min-height: 65px; border-bottom: 10px solid #000; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 20px; padding: 0 10px; }
+.admin-brand { align-self: center; color: #000; font: bold 22px Georgia, serif; }
+.admin-nav { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 3px; }
+.admin-nav a, .admin-nav button { display: block; border: 0; border-radius: 10px 10px 0 0; padding: 13px 20px 7px; background: #f4eeed; color: #000; font: bold 12px/19px sans-serif; text-decoration: none; cursor: pointer; }
+.admin-nav a.active, .admin-nav a:hover, .admin-nav button:hover { color: #fff; background: #0672be; }
+.admin-nav form { margin: 0; }
+.admin-main, .admin-footer { width: 98%; margin: 0 auto; }
+.admin-main > h1 { margin: 20px 0; padding-left: 20px; border-bottom: 5px dotted #000; font-size: 1.5em; }
+.admin-footer { padding: 20px 0; border-top: 1px solid #ccc; }
+.login-page { min-height: 100vh; display: flex; flex-direction: column; }
+.login-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px 16px; }
+.login-card { width: 100%; max-width: 480px; padding: 32px; border: 1px solid #ddd; border-radius: 8px; background: #fff; box-shadow: 0 4px 18px rgba(0, 0, 0, .08); }
+.login-form fieldset { min-width: 0; margin: 0; border: 0; padding: 0; }
+.login-form legend { padding: 0; color: #333; font-size: 150%; font-weight: bold; }
+.login-form p { margin: 20px 0; }
+.login-form label { display: block; font-size: 110%; font-weight: bold; }
+.login-form input { display: block; width: 100%; margin-top: 6px; padding: 10px 12px; border: 1px solid #aaa; border-radius: 4px; font-size: 100%; }
+.login-form input:focus { border-color: #0672be; outline: 2px solid rgba(6, 114, 190, .25); }
+.login-actions { margin-top: 24px; text-align: center; }
+.login-actions button { width: 100%; padding: 11px 20px; border: 0; border-radius: 4px; color: #fff; background: #0672be; font-size: 16px; font-weight: bold; cursor: pointer; }
+.login-actions button:hover { background: #055b98; }
+.login-actions button:focus-visible { outline: 3px solid #80bce5; outline-offset: 2px; }
+.login-page .admin-footer { flex-shrink: 0; }
+.message, .errors, .login-main [role=alert] { padding: 20px; background: #ffe4e1; color: #bb272d; font-weight: bold; }
+.selection { margin-bottom: 20px; }
+.selection a { display: inline-block; margin: 3px 12px 3px 0; }
+#comment-editor { min-height: 120px; background: #fff; }
+table { width: 100%; border-collapse: collapse; }
+.settings th, .settings td { border: 1px solid gray; padding: 10px; vertical-align: top; }
+.settings th { width: 135px; background: #f4f4f4; text-align: center; }
+.required::after { content: '*'; color: #bb272d; }
+input, select, textarea, button { font: inherit; }
+input, select, textarea { max-width: 100%; padding: 5px; }
+textarea { width: 100%; min-height: 80px; }
+.wide { width: 100%; }
+.period { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.hint { margin: 5px 0; font-size: 12px; color: #666; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0 25px; }
+.actions button, #set-defaults { padding: 5px 18px; border: 1px solid #dcdcdc; background: linear-gradient(#f9f9f9, #e9e9e9); color: #666; font-weight: bold; cursor: pointer; }
+.preview-note { text-align: center; }
+.preview-wrap { padding: 20px 10px; background: #f2f2f2; }
+.preview { max-width: 620px; margin: auto; padding: 10px; background: #fff; }
+.preview h2 { border-left: 5px solid #363947; padding-left: 10px; }
+.preview h3 { border-bottom: 2px solid #363947; padding-bottom: 5px; }
+.category-nav { padding: 10px 20px; background: #f5f5f5; }
+.category-nav a { display: inline-block; margin-right: 15px; }
+.schedule { margin: 25px 0; }
+.schedule h4 { margin: 0; padding: 8px 10px; background: #bfe9ef; border-top: 2px solid #363947; }
+.schedule table { border-bottom: 2px solid #363947; }
+.schedule th { border-bottom: 2px solid #363947; }
+.schedule th, .schedule td { padding: 8px; text-align: center; }
+.schedule tbody tr:nth-child(odd) { background: #f2f2f2; }
+.schedule td input[type=text] { width: 100%; }
+.schedule label.comment { display: block; margin-top: 10px; }
+@media (max-width: 600px) {
+    .admin-header { align-items: flex-start; gap: 5px; }
+    .admin-brand { padding: 10px 0; }
+    .admin-nav a, .admin-nav button { padding: 8px 10px; }
+    .settings th, .settings td { display: block; width: 100%; }
+    .preview-wrap { padding: 10px; }
+    .schedule th, .schedule td { padding: 4px; }
+}

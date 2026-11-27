@@ -1,0 +1,307 @@
+@charset "UTF-8";
+
+/* インフォメーション：休業日 */
+
+#info-closed h2 {
+	font-size: 16px;
+	background: #BFE9EF;
+	line-height: 40px;
+	margin: 0 0 16px 0;
+}
+
+#info-closed h3.subtitle {
+	font-weight: bold;
+	border-left: #BFE9EF solid 10px;
+	padding: 4px 6px;
+	margin: 30px 0 4px 0;
+}
+#info-closed hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#info-closed .text {
+	padding: 0 10px 10px 10px;
+	line-height: 1.8;
+}
+
+/*  営業日カレンダー */
+#info-closed .calendar {
+	width: 300px;
+	border-collapse: collapse;
+	float: left;
+	margin-bottom: 20px;
+}
+#info-closed .calendar caption {
+	text-align: center;
+	letter-spacing: 4px;
+	padding: 4px 0;
+}
+#info-closed .calendar th,
+#info-closed .calendar td {
+	border:1px solid #CCC;
+	text-align:center;
+	line-height:30px;
+}
+#info-closed .calendar th {
+	background:#F2F2F2;
+}
+#info-closed .calendar th:first-child {
+	color:#E60019;
+}
+#info-closed .calendar th:last-child {
+	color:#33BFDB;
+}
+#info-closed .calendar td div {
+	text-align:center
+}
+#info-closed .saturday {
+	color: #FFF;
+	background: #E60019;
+}
+#info-closed .sunday {
+	color: #FFF;
+	background: #E60019;
+}
+#info-closed .holiday {
+	color: #FFF;
+	background: #E60019;
+}
+
+#info-closed .wkp-closed {
+	float: right;
+	width: 280px;
+	margin: 30px 0;
+}
+#info-closed .wkp-closed h4,
+#info-closed .wkp-closed p {
+	font-weight: bold;
+}
+
+#info-closed .attention {
+	overflow: hidden;
+	color: #E60019;
+	text-align: center;
+	padding: 4px 10px 10px 10px;
+	margin: 20px 10px;
+	border: #E60019 solid 1px;
+	background: #FFEEEE;
+}
+#info-closed .attention h4 {
+	text-align: center;
+	font-weight: bold;
+}
+	
+/*  納品日・お届け予定日一覧 */
+#info-closed .nav {
+	border-top: #E60019 solid 1px;
+	border-bottom: #E60019 solid 1px;
+	overflow: hidden;
+	background: #FFEEEE;
+}
+#info-closed .nav h4 {
+	text-align: center;
+	color: #E60019;
+	font-weight: bold;
+	padding: 14px 10px 0 10px;
+}
+#info-closed .nav ul {
+	width: 84%;
+	margin: 10px auto;
+	overflow: hidden;
+}
+#info-closed .nav li {
+	float: left;
+}
+#info-closed .nav li a {
+	display: block;
+	color: #000;
+	width: auto;
+	padding: 6px 8px;
+}
+#info-closed .nav li a:hover {
+	color: #E60019;
+}
+#info-closed .note {
+	padding: 10px;
+	line-height: 1.8;
+}
+#info-closed .sch {
+	overflow: hidden;
+	margin-bottom: 20px;
+}
+#info-closed .sch h4 {
+	background: #BFE9EF;
+	font-weight: bold;
+	padding: 8px 10px;
+	border-top: #363947 solid 2px;
+}
+#info-closed .sch-table {
+	width: 100%;
+	height: auto;
+	border-collapse: collapse;
+	font-size: 12px;
+	border-bottom: #363947 solid 2px;
+}
+#info-closed .sch-table tr.bg {
+	background: #F2F2F2;
+}
+#info-closed .sch-table th {
+	text-align: center;
+	padding: 9px 10px;
+	border-top: #363947 solid 2px;
+	border-bottom: #363947 solid 2px;
+	font-weight: bold;
+}
+#info-closed .sch-table td {
+	text-align: center;
+	padding: 9px 10px;
+	font-weight: bold;
+}
+#info-closed .sch-table tr.closed {
+	color: #E60019;
+}
+#info-closed .sch .add {
+	margin: 10px 0;
+	color: #E60019;
+	font-size: 13px;
+}
+	
+/* お問い合わせ */
+#info-closed .contact {
+	background: #FFF;
+	overflow: hidden;
+	padding: 14px;
+}
+#info-closed .contact p.mailtel {
+	float: left;
+	margin-right: 20px;
+	text-align: center;
+}
+#info-closed .contact p.mailtel a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#info-closed .calendar {
+		float: none;
+		margin: 0 auto;
+	}
+	#info-closed .wkp-closed {
+		float: none;
+		margin: 20px auto;
+	}
+	#info-closed .attention {
+		text-align: left;
+	}
+	
+	#info-closed .nav h4 {
+		text-align: left;
+	}
+	#info-closed .nav ul {
+		width: 98%;
+	}
+	
+	
+	#info-closed br.none {
+		display: none;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	
+	#info-closed .calendar {
+		float: none;
+		margin: 0 auto;
+	}
+	#info-closed .wkp-closed {
+		float: none;
+		margin: 20px auto;
+	}
+	#info-closed .attention {
+		text-align: left;
+	}
+	
+	#info-closed .nav h4 {
+		text-align: left;
+	}
+	#info-closed .nav ul {
+		width: 98%;
+	}
+
+	
+	#info-closed br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	
+	#info-closed .calendar {
+		float: none;
+		margin: 0 auto;
+	}
+	#info-closed .wkp-closed {
+		float: none;
+		margin: 20px auto;
+	}
+	#info-closed .attention {
+		text-align: left;
+	}
+	
+	#info-closed .nav h4 {
+		text-align: left;
+	}
+	#info-closed .nav ul {
+		width: 98%;
+	}
+	
+	#info-closed .contact p.mailtel {
+		float: none;
+	}
+	
+	#info-closed br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	
+	#info-closed .calendar {
+		float: none;
+		margin: 0 auto;
+	}
+	#info-closed .wkp-closed {
+		float: none;
+		margin: 20px auto;
+	}
+	#info-closed .attention {
+		text-align: left;
+	}
+	
+	#info-closed .nav h4 {
+		text-align: left;
+	}
+	#info-closed .nav ul {
+		width: 98%;
+	}
+	
+	#info-closed .contact p.mailtel {
+		float: none;
+	}
+	
+	#info-closed br.none {
+		display: none;
+	}
+}
+
+

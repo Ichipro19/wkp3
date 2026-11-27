@@ -1,0 +1,906 @@
+@charset "UTF-8";
+
+form {
+	/*width:960px;*/
+	margin:0px auto;
+}
+input, textarea, select,option {
+	font-size:110%;
+	padding:5px;
+	border-radius:0px;
+}
+input {
+	padding:10px;
+}
+
+#cart input[type=submit] {
+	
+	margin: 0;
+	padding: 0;
+	background: none;
+	border: none;
+	border-radius: 0;
+	outline: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	color: #FFF;
+	font-size: 18px;
+	font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, Osaka, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+}
+#cart h2 {
+	font-size: 18px;
+	margin-top: 20px;
+	text-align: center;
+}
+#cart h2 img {
+	margin-right: 15px;
+    vertical-align: middle;
+}
+#cart hr {
+	border: 1px;
+	color: gray;
+}
+.b-blue {
+	background: #0672BE;
+}
+.b-org {
+	background: #fad8a6;
+}
+.b-grn {
+	background: #d4eca0;
+}
+.b-pink {
+	background: #fdd1da;
+}
+.shohinimg {
+	border:1px solid #CCC;
+	padding:5px;
+	color:gray;
+}
+.kojin {
+	width:100%;
+	text-align:center;
+	margin:20px auto;
+	color:red
+}
+.kojin label {
+	font-size:150%;
+}
+#shohin-list h3.oa-supply {
+	background: #FF6860;
+	font-size: 14px;
+	color: #FFF;
+	padding: 8px 0 8px 4px;
+	margin: 10px 0;
+	text-align: left;
+}
+
+#shohin-list table {
+    	border-collapse: collapse;
+    	margin-bottom:30px;
+    }
+#shohin-list th, td {
+    	border-bottom :1px solid #FF6860;
+    	padding:5px;
+    	
+    }
+#shohin-list th {
+    	width: 150px;
+    	text-align: center;
+    	font-weight: bold;
+    }
+#shohin-list td {
+    	background-color: #FFF;
+    	vertical-align: top;
+    	}
+#shohin-list td.sname {
+    	font-weight: bold;
+    	}
+#shohin-list td.siyo {
+    	font-size:0.8em;
+    	}
+#shohin-list td.aka {
+    	color: #FF6860;
+    	}
+#shohin-list span.tanka {
+	color: #FF6860;
+	font-size: 1.5em;
+	font-weight: bold;
+    	}
+#shohin-list span.sbiko {
+    	font-size:0.8em;
+    	}
+#shohin-list form input,option, select {
+    	font-size: 18px;
+    	}	
+#shohin-list img {
+    	width: 100px;
+    }
+	#shohin-list img.bimg {
+		width: 160px;
+	}
+#recommend {
+	border: 1px solid red;
+	display:inline-block;
+	margin:0px auto;
+}
+#flow {
+	margin-top: 20px;
+	margin-bottom: 40px;
+	overflow: hidden;
+	border-top: 1px solid #EEE;
+	border-bottom: 1px solid #EEE;
+	padding: 20px 0px;
+}
+#flow ul {
+	width: 960px;
+	height: auto;
+	margin: 0 auto;
+	padding: 0;
+	font-size: 14px;
+	text-align: center;
+	color: #A9A9A9;
+}
+#flow li {
+	display: block;
+	width: 23%;
+	list-style-type: none;
+	float: left;
+	padding: 8px 0;
+	margin: 0;
+	line-height: 1.6;
+	
+}
+#flow li.active {
+	color: #000;
+}
+#flow li.arrow {
+	width: 20px;
+	color: #A9A9A9;
+}
+
+
+table {
+	width: 960px;
+	margin: 0 auto;
+	border-collapse: collapse;
+	/*border: 1px #CCC solid;*/
+}
+#cart .center {
+	text-align: center;
+}
+#cart .right {
+	text-align: right;
+}
+#cart .left {
+	text-align: left;
+}
+.total {
+	font-weight: bold;
+	font-size:1.2em;
+}
+#order-list table {
+	font-size: 90%;
+	margin-top:10px;
+	margin-bottom: 40px;
+}
+#order-list thead {
+	border-top: 1px solid #CCC;
+}
+#order-list tfoot .kei {
+	border-bottom: 1px solid #CCC;
+	padding-bottom: 10px;
+}
+#order-list th {
+	padding: 8px;
+	border: none;
+	text-align: center;
+	border-bottom: 1px solid #CCC;
+	
+}
+#order-list td {
+	padding: 8px;
+	border-bottom: 1px solid #CCC;
+	font-size: 13px;
+}
+#member table {
+	font-size: 90%;
+	margin-bottom: 20px;
+	margin-top:20px;
+}
+#member .login {
+	float:right;
+}
+#member th {
+	padding: 10px;
+	border: 1px #CCC solid;
+	background: #EEE;
+}
+#member td {
+	padding: 10px;
+	border: 1px #CCC solid;
+	font-size: 13px;
+}
+
+.note {
+	text-align: left;
+	font-size: 14px;
+	margin: 20px 0;
+}
+.fsmall{
+	font-size:10px;
+	line-height:1.3em;
+}
+#sign-up table {
+	font-size: 90%;
+	margin-bottom: 20px;
+}
+#sign-up table th {
+	padding: 10px;
+	border: 1px #CCC solid;
+	background: #EEE;
+	vertical-align: middle;
+}
+#sign-up table td {
+	padding: 10px;
+	border: 1px #CCC solid;
+	font-size: 13px;
+}
+#order-detail table {
+	font-size: 90%;
+	margin-bottom: 20px;
+}
+#order-detail table th {
+	padding: 10px;
+	border: 1px #CCC solid;
+	background: #EEE;
+}
+#order-detail table td {
+	padding: 10px;
+	border: 1px #CCC solid;
+	font-size: 13px;
+}
+.hissu {
+	color: #FF931E;
+}
+img.vm {
+	vertical-align: middle;
+}
+ a {
+	color: #000;
+}
+a:hover {
+	color: gray;
+}
+#ctmMst th {
+	background-color:#F2F2F2;
+	width:200px;
+}
+#cart h3 {
+	color: #FF931E;
+	text-align:center;
+	font-size: 18px;
+}
+#ctmMst p {
+	text-align:center;
+}
+#total_area td {
+	text-align:right;
+	font-size:1em;
+	border:none;
+	padding:0px;
+	padding-top:10px;
+	padding-right: 10px;
+}
+#total_area td.kei {
+	color: #FF931E;
+	font-size:2em;
+	line-height:1em;
+	padding-top:15px;
+}
+#kojintext {
+	width:940px;
+	height:200px;
+	overflow: scroll;
+	margin:0 auto;
+	text-align: left;
+	font-size: 12px;
+	border: 1px solid #CCC;
+	padding: 8px;
+	line-height: 1.6;	
+}
+#endmsg {
+	width:960px;
+	height:auto;
+	margin:0px auto;
+	text-align:center;
+}
+#order-end div {
+	max-width: 960px;
+	width: 90%;
+	padding: 10px;
+	border: 1px #CCC solid;
+	font-size: 13px;
+	margin: 20px auto;
+}
+#order-end img {
+	max-width:200px;
+	max-height: 300px;
+	float:right;
+}
+#member img {
+	max-width:200px;
+	max-height: 300px;
+	float:right;
+}
+
+#order-detail img.np {
+	margin:5px;
+}
+#nayamichk div.checkbox {
+	display: inline-block;
+}
+#order-detail textarea {
+	width:98%;
+}
+#cart div {
+	
+}
+.gray-btn {
+  background: #cccccc;
+  font-size: 18px;
+  text-decoration: none;
+  margin-top:10px;
+  margin-right:10px;
+  margin-bottom:10px;
+  width:240px;
+  height: 28px;
+  display: inline-block;
+  padding: 10px;
+  
+}
+
+.gray-btn a {
+  text-decoration: none;
+  color: #FFF;
+  font-weight: normal;
+}
+.gray-btn:hover {
+  background: #dddddd;
+  text-decoration: none;
+}
+
+.next-btn {
+  background: #FF931E;
+  font-size: 18px;
+  text-decoration: none;
+  margin-top:10px;
+  margin-right:10px;
+  margin-bottom:100px;
+  width:240px;
+  height: 28px;
+  display: inline-block;
+  padding: 10px;
+}
+.next-btn a {
+  text-decoration: none;
+  color: #FFF;
+  font-weight: normal;
+}
+.next-btn:hover {
+  background: #FF4500;
+  text-decoration: none;
+}
+
+
+#footer {
+	text-align: center;
+	font-size: small;
+	margin: 20px 0;
+}
+input[type=checkbox].doui {
+    width: 30px;
+    height: 30px;
+  -moz-transform-origin: center center;
+  -moz-transform: scale( 2 , 2 );
+    vertical-align: middle;
+}
+
+#ctminput {
+	background:#FCC;
+}
+.button {
+	margin:0px auto;
+}
+
+#flashMessage{
+	width: 920px;
+	background-color: #ffe4e1;
+	color:#BB272D;
+	font-weight: bold;
+	line-height:1.5em;
+	padding:20px;
+	margin:0px auto;
+	margin-bottom:20px;
+}
+.error-message {
+	position: relative;
+	display: inline-block;
+	padding: 0 15px;
+	width: auto;
+	min-width: 115px;
+	height: auto;
+	color: #F6F6F6;
+	line-height: 40px;
+	text-align: center;
+	background: #FF931E;
+	z-index: 0;
+	margin-left:10px;
+	font-weight: bold;
+	
+	}
+.error-message:after {
+	content: "";
+	position: absolute;
+	top: 50%; left: -10px;
+	margin-top: -10px;
+	display: block;
+	width: 0px;
+	height: 0px;
+	border-style: solid;
+	border-width: 10px 10px 10px 0;
+	border-color: transparent #FF931E transparent transparent;
+}
+.attention {
+	width: 100%;
+	height: auto;
+	padding: 10px;
+	font-size: 16px;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	padding-bottom:15px;
+	margin-bottom: 10px;
+	padding-top: 15px;
+}
+.attention img {
+	float: left;
+	padding: 0 20px 0 24px;
+}
+.attention span {
+	font-weight: bold;
+}
+
+/*------------------------------*/
+/* 入力モード切替               */
+/*------------------------------*/
+/* 日本語入力 */
+.jp {
+	ime-mode:active;
+}
+.en {
+	ime-mode:disabled;
+}
+
+span.span_im {
+    background: #900 none repeat scroll 0% 0%;
+    padding: 5px;
+    color: #FFF;
+    font-family: "メイリオ","ＭＳ ゴシック","ヒラギノ角ゴ4";
+    font-size: 0.8em;
+    border-radius: 6px;
+    float:right;
+}
+
+/*** タブレットサイズ 大 ***/
+@media only screen and (min-width:769px) and (max-width:979px) {
+	
+form {
+		width: 98%;
+	margin:0px auto;
+}
+	#flow ul {
+		width: 98%;
+	}
+	#flow li {
+		width: 22%;
+	}
+	table {
+		width: 98%;
+		margin-left: 10px;
+		margin-right: 10px;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+	.msgWaku {
+		width:95%;
+	}
+	#endmsg {
+		width:95%;
+	}
+	#kojintext {
+		width: 95%;
+	}
+	#flashMessage{
+		width: 90%;
+	}
+	
+}
+/*** タブレットサイズ ***/
+@media only screen and (min-width:481px) and (max-width:768px) {
+	
+form {
+		width: 98%;
+	margin:0px auto;
+}
+	#flow ul {
+		width: 96%;
+	}
+	#flow li {
+		width: 21%;
+		font-size: 12px;
+	}
+	
+	table {
+		width: 97%;
+		margin-left: 10px;
+		margin-right: 10px;
+		border: none;
+	}
+	
+	textarea {
+		height:100px;
+	}
+	input[type=checkbox].doui {
+	    width: 30px;
+	    height: 30px;
+	  -moz-transform-origin: center center;
+	  -moz-transform: scale( 2 , 2 );
+	    vertical-align: middle;
+	}
+	#order-detail table thead th, #order-detail table tbody th, #order-detail table tbody td {
+		width: 95%;
+		display: block;
+		border-top: none;
+	}
+	#order-detail table thead tr:first-child th {
+		border-top: 1px solid #CCC;
+	}
+	
+	#order-end div {
+		width: 90%;
+		padding: 10px;
+		border: 1px #CCC solid;
+		font-size: 13px;
+		margin: 20px auto;
+	}
+	
+	textarea.mb {
+		width: 96%;
+		box-sizing: border-box;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+	}
+	form .submit input[type=submit]{
+	
+		width: 100%;
+		height:50px;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+	.msgWaku {
+		width:95%;
+	}
+	#endmsg {
+		width:95%;
+	}
+	#kojintext {
+		width: 90%;
+	}
+	#sign-up table thead th, #sign-up table tbody th, #sign-up table tbody td {
+		width: 92%;
+		display: block;
+		border-top: none;
+	}
+	#sign-up table tbody tr:first-child th {
+		border-top: 1px solid #CCC;
+	}
+	form input[type=text]{
+		width: 95%;
+	}
+	#flashMessage{
+		width: 90%;
+	}
+	
+}
+
+/*** スマートフォンサイズ ***/
+@media only screen and (max-width:480px) {
+
+	form {
+			width: 98%;
+		margin:0px auto;
+	}
+	form .submit input[type=submit]{
+	
+		width: 100%;
+		height:50px;
+	}
+	input, textarea, select,option {
+		font-size:140%;
+		height:2.5em;
+	}
+	input[type=button] {
+		font-size:100%;
+	}
+	input[type=checkbox], input[type=radio] {
+		height:1em;
+	}
+	label {
+		font-size:120%;
+	}
+	textarea {
+		height:100px;
+	}
+	input[type=checkbox].doui {
+	    width: 20px;
+	    height: 20px;
+	    -moz-transform-origin: center center;
+	    -moz-transform: scale( 1.5 , 1.5 );
+	    -webkit-transform: scale(1.5);
+		-webkit-transform-origin: right bottom;
+	    transform: scale(1.5);
+	    vertical-align: middle;
+	}
+
+	#flow ul {
+		width: 96%;
+	}
+	#flow li {
+		width: 20%;
+		font-size: 12px;
+	}
+	#flow img {
+		vertical-align: middle;
+		margin-top:10px;
+	}
+	
+	table {
+		width: 96%;
+		margin-left: 10px;
+		margin-right: 10px;
+		border: none;
+	}
+	
+	#text {
+		width: 90%;
+		height: 200px;
+		overflow: scroll;
+		margin:0 10px;
+	}
+	
+	#order-list table td {
+		font-size: 70%;
+	}
+	#order-list table thead {
+		display: none;
+	}
+	#order-list table tbody td.number, #order-list table tfoot td.number {
+		display: none;
+	}
+	
+	#order-detail table thead th, #order-detail table tbody th, #order-detail table tbody td {
+		width: 92%;
+		display: block;
+		border-top: none;
+	}
+	#order-detail table thead tr:first-child th {
+		border-top: 1px solid #CCC;
+	}
+	
+	#sign-up table thead th, #sign-up table tbody th, #sign-up table tbody td {
+		width: 92%;
+		display: block;
+		border-top: none;
+	}
+	#sign-up table tbody tr:first-child th {
+		border-top: 1px solid #CCC;
+	}
+	
+	#order-list table thead th, #order-list table tbody th,  #order-list table tfoot td {
+		width: 92%;
+		border: none;
+	}
+	#order-list table thead tr:first-child th {
+		border-top: 0px;
+	}
+	#order-list tbody tr {
+		line-height:1.5em;
+		border-top: 1px solid #CCC;
+		
+	}
+	#order-list td.col_1{
+		border: 0px;
+		float:left;
+		display: inline-block;
+		vertical-align:top;
+	}
+	#order-list td.col_2{
+		border: 0px;
+		display: block;
+		font-weight: bold;
+		font-size:0.9em;
+	}
+	#order-list td.col_3{
+		border: 0px;
+		padding-top: 5px;
+	}
+	#order-list td.col_4{
+		border: 0px;
+		display: inline;
+	}
+	#order-list td.col_5{
+		border: 0px;
+		display: inline;
+	}
+	#order-list td.col_6{
+		border: 0px;
+		display: inline;
+		float:right;
+	}
+	#order-list td.col_3:before{
+		content: '単価：'
+	}
+	#order-list td.col_4:before{
+		content: '数量：'
+	}
+	#order-list td.col_5:before{
+		content: '小計：'
+	}
+	#order-list tfoot tr {
+		padding-top:5px;
+		line-height:1.2em;
+		display:block;
+		text-align: right;
+	}
+	#order-list tfoot tr.kei1 {
+		padding-top:10px;
+		line-height:1.2em;
+		display:block;
+		text-align: right;
+		border-top:1px solid #CCC;
+	}
+	#order-list tfoot td {
+		text-align: right;
+		font-size: 1em;
+		padding-right:10px;
+		display: inline;
+		line-height:2em;
+	}	
+	#order-list tfoot td.kei {
+		font-weight: bold;
+		font-size:2em;
+		border: none;
+	}
+	#total_area {
+		border-bottom: 1px #CCC solid;
+				
+	}
+	#order-end div {
+		width: 90%;
+		padding: 10px;
+		border: 1px #CCC solid;
+		font-size: 13px;
+		margin: 20px auto;
+	}
+	
+	#member table tbody th, #member table tbody td {
+
+	}
+	#member table {
+		border-top: 1px solid #CCC;
+		border-left: 1px solid #CCC;
+		border-right: 1px solid #CCC;
+
+	}
+	#member table th {
+		border: 0px;
+		padding: 10px;
+		border-bottom: 1px solid #CCC;
+		display: inline-block;
+	}
+	#member td {
+		border: 0px;
+		border-bottom: 1px solid #CCC;
+		display: inline-block;
+
+	}
+	#member td.bege {
+		background: #fef9e5 !important;
+		font-weight: bold;
+		display: block;
+		width:95%;
+	}
+
+	
+	input.mb {
+		width: 96%;
+		box-sizing: border-box;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+	}
+	
+	textarea.mb {
+		width: 96%;
+		box-sizing: border-box;
+		-webkit-box-sizing: border-box;
+		-moz-box-sizing: border-box;
+	}
+	
+	#footer {
+		font-size: xx-small;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+	#order-detail img.np {
+		width: 98%;
+	}
+	.msgWaku {
+		width:95%;
+	}
+	#endmsg {
+		width:95%;
+	}
+	span.smpbr{
+		display: block;
+	}
+	
+	#kojintext {
+		width: 90%;
+	}
+	#flashMessage{
+		width: 90%;
+	}
+	#shohin-list th, td {
+    	border-bottom :none;
+    	padding:5px;
+		display: inline-block;
+    }
+	#shohin-list th {
+    	display: none;
+    }
+	#shohin-list td {
+    	float:left;
+	}
+	#shohin-list td.suryo {
+	    float:right;
+	}
+	#shohin-list tr {
+		border-bottom :1px solid #FF6860;
+	}
+	#shohin-list td.simg {
+		width: 100px;
+		height:100px;
+	}
+	#shohin-list img.bimg {
+		width: 150px;
+		min-width: 150px;
+	}
+	#d_cart input[type=submit] {
+		margin:-8px;
+	}
+	
+}

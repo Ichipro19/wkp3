@@ -1,0 +1,9 @@
+#kojintext, .checkout-value { white-space: pre-wrap; overflow-wrap: anywhere; }
+#kojintext { box-sizing: border-box; max-width: 100%; }
+#ctmMst input, #ctmMst textarea, #ctmMst select { box-sizing: border-box; max-width: 100%; }
+.checkout-address label { display: block; margin-top: 8px; }
+.checkout-address input { display: block; width: 100%; max-width: 600px !important; }
+.checkout-errors { color: #a32121; background: #ffe4e1; padding: 15px; margin: 15px auto; }
+.checkout-errors ul { margin-left: 1.5em; }
+.checkout-complete p { margin: 20px 0; }
+#cart input[type=submit]:disabled { opacity: .5; cursor: not-allowed; }

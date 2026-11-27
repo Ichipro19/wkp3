@@ -1,0 +1,531 @@
+@charset "UTF-8";
+
+/* 宅配袋 */
+
+nav#takuhai {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#takuhai li {
+	float: left;
+}
+nav#takuhai li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#takuhai li a:hover {
+	color: #FC0;
+}
+
+#takuhai p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#takuhai h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #FF6860;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#takuhai h3.subtitle {
+	font-weight: bold;
+	border-left: #FF6860 solid 10px;
+	padding: 4px 6px;
+	margin: 20px 0 4px 0;
+}
+#takuhai hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#takuhai .yellow-head {
+	margin-top: 30px;
+	margin-bottom: 12px;
+	font-size: 12px;
+}
+
+#takuhai .p-info img {
+	float: left;
+	width: 200px;
+	padding: 10px 0;
+}
+#takuhai .p-info ul {
+	float: left;
+	margin: 0 0 10px 20px;
+	width: 380px;
+}
+#takuhai .p-info li {
+	border-bottom: #CCC solid 1px;
+	padding: 10px 0;
+	font-weight: bold;
+}
+#takuhai .p-info .order {
+	text-align: right;
+}
+#takuhai .p-info .order a {
+	display: block;
+	width: 126px;
+	line-height: 26px;
+	padding-left: 1.5em;
+	font-size: 12px;
+	color: #FFF;
+	text-align: center;
+	text-decoration: none;
+	background: #FF931E url(../img/icon_order_arrow.png) 14% 50% no-repeat;
+	margin-left: auto;
+}
+#takuhai .p-info .order a:hover {
+	background: #FCAA59 url(../img/icon_order_arrow.png) 14% 50% no-repeat;
+}
+
+#takuhai .contact {
+	border-top: #333 solid 1px;
+	border-bottom: #333 solid 1px;
+	padding: 10px 6px;
+	margin-right: 10px;
+	float: left;
+}
+#takuhai .contact-btn a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#takuhai .contact-btn span {
+	padding: 0 0 0 0.5em;
+	font-weight: bold;
+}
+
+#takuhai .flow-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+}
+#takuhai .flow-head h4 {
+	background: #FCE4E3;
+	padding: 10px 0;
+	margin: 0 0 10px 0;
+}
+#takuhai .detail {
+	float: left;
+	margin: 0 0 30px 20px;
+	width: 480px;
+}
+#takuhai .detail p {
+	border-top: #CCC solid 1px;
+	padding: 10px 0;
+}
+#takuhai .detail a {
+	font-weight: bold;
+	color: #FF931E;
+	text-decoration: none;
+}
+#takuhai .detail a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+#takuhai img.icon {
+	padding-right: 0.5em;
+}
+
+#takuhai .attention {
+	width: 100%;
+	height: auto;
+	padding: 10px;
+	font-size: 16px;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#takuhai .attention img {
+	float: left;
+	padding: 0 20px 0 24px;
+}
+#takuhai .attention span {
+	font-weight: bold;
+}
+
+#takuhai .go-cart {
+	text-align: center;
+	margin-top: 10px;
+}
+#takuhai .go-cart a {
+	text-decoration: none;
+	color: #FF931E;
+	font-weight: bold;
+}
+#takuhai .go-cart a:hover {
+	color: #363947;
+}
+
+#takuhai .products {
+	overflow: hidden;
+	border-bottom: #CCC solid 1px;
+	margin: 10px 0;
+}
+#takuhai .products .p-img {
+	float: left;
+	width: 200px;
+	padding: 10px;
+}
+#takuhai .products .details {
+	float: right;
+	width: 360px;
+	margin: 10px 0;
+}
+#takuhai .products .details p.p-name {
+	font-size: 18px;
+	font-weight: bold;
+}
+#takuhai .products .details p.sub-info {
+	margin-top: 0.5em;
+}
+#takuhai .products .add-cart {
+	text-align: right;
+	margin: 0 0 20px;
+}
+#takuhai .products .add-cart p.price {
+	font-size: 21px;
+	font-weight: bold;
+	color: #E60019;
+}
+
+#takuhai .order-fax {
+	width: 100%;
+	height: auto;
+	overflow: hidden;
+	padding: 10px;
+	font-size: 24px;
+	color: #FF931E;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#takuhai .order-fax p.pdf {
+	float: left;
+	width: 50%;
+	text-align: center;
+}
+#takuhai .order-fax p.faxnm {
+	float: right;
+	width: 50%;
+	line-height: 1.2;
+	text-align: center;
+}
+#takuhai .order-fax a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+
+#takuhai .order-before {
+	width: 98%;
+	height: auto;
+	margin: 0 auto;
+	background: #F2F2F2;
+	padding: 10px;
+	overflow: hidden;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#takuhai .order-before .note {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#takuhai .order-before .contact-before {
+	background: #FFF;
+	overflow: hidden;
+	padding: 14px;
+}
+#takuhai .order-before .contact-before p.mailtel {
+	float: left;
+	margin-right: 20px;
+	text-align: center;
+}
+
+#takuhai .order-before .contact-before p.mailtel a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#takuhai .p-info img {
+		float: none;
+	}
+	#takuhai .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#takuhai .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#takuhai .contact-btn {
+		text-align: center;
+	}
+	
+	#takuhai .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#takuhai .f-allow {
+		display: none;
+	}
+	#takuhai .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#takuhai .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#takuhai .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#takuhai .products .details {
+		width: 66%;
+	}
+	
+	#takuhai br.none {
+		display: none;
+	}
+	
+
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	#takuhai .p-info img {
+		float: none;
+	}
+	#takuhai .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#takuhai .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#takuhai .contact-btn {
+		text-align: center;
+	}
+	
+	#takuhai .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#takuhai .f-allow {
+		display: none;
+	}
+	#takuhai .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#takuhai .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#takuhai .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#takuhai .products .details {
+		width: 66%;
+	}
+	
+	#takuhai .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#takuhai .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#takuhai br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#takuhai p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#takuhai .p-info img {
+		float: none;
+	}
+	#takuhai .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#takuhai .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#takuhai .contact-btn {
+		text-align: center;
+	}
+	
+	#takuhai .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#takuhai .f-allow {
+		display: none;
+	}
+	#takuhai .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#takuhai .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#takuhai .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#takuhai .products .details {
+		width: 66%;
+	}
+	
+	#takuhai .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#takuhai .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#takuhai br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	#takuhai p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#takuhai .p-info img {
+		float: none;
+	}
+	#takuhai .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#takuhai .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#takuhai .contact-btn {
+		text-align: center;
+	}
+	
+	#takuhai .flow-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#takuhai .f-allow {
+		display: none;
+	}
+	#takuhai .detail {
+		float: none;
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+	#takuhai .detail p {
+		border-top: none;
+		border-bottom: #CCC solid 1px;
+	}
+	
+	#takuhai .products .p-img {
+		width: 30%;
+		padding: 10px 10px 10px 0;
+	}
+	#takuhai .products .details {
+		width: 66%;
+	}
+	
+	#takuhai .order-fax p.pdf {
+		float: none;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	#takuhai .order-fax p.faxnm {
+		float: none;
+		width: 100%;
+	}
+	
+	#takuhai br.none {
+		display: none;
+	}
+	
+	#takuhai .order-before .contact-before p.mailtel {
+	float: none;
+	margin-right: 0;
+	margin-bottom: 10px;
+	text-align: center;
+	}
+}
+
+

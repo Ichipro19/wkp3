@@ -1,0 +1,565 @@
+@charset "UTF-8";
+
+/* レイアウト・デザイン */
+body {
+	margin: 0;
+	font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, Osaka, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+	color: #363947;
+	background: #F2F2F2;
+	font-size: 14px;
+}
+
+#container {
+	width: 960px;
+	margin: 0 auto;
+	padding: 0 10px;
+	background: #FFF;
+}
+
+header {
+	margin: 0;
+}
+
+#content {
+	width: 600px;
+	float: left;
+	margin: 0 0 50px;
+
+}
+
+#side {
+	width: 300px;
+	float: right;
+	margin: 30px 0 50px;
+}
+
+footer {
+	clear: both;
+}
+
+.listmark {
+	font-size: 10px;
+}
+
+.blue {
+	color: #33BFDB;
+}
+.pink {
+	color: #FF6860;
+}
+.green {
+	color: #58BE89;
+}
+.red {
+	color: #E60019;
+}
+.org {
+	color: #FF931E;
+}
+.gry {
+	color: #666;
+}
+.bk {
+	color: #363947;
+}
+
+.small {
+	font-size: 12px;
+}
+.bold {
+	font-weight: bold;
+}
+
+hr {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:1em 0;
+  padding:0;
+}
+
+
+/* ヘッダー */
+header {
+	border-top: #363947 solid 8px;
+}
+#site {
+	float: left;
+	padding: 16px 0 0 6px;
+}
+#site aside {
+	font-size: 13px;
+}
+
+#header-info {
+	float: right;
+	text-align: right;
+	width: 330px;
+}
+#header-info ul {
+	height: 34px;
+}
+#header-info li {
+	display: inline;
+	padding: 8px 10px;
+	float: right;
+}
+#header-info li img {
+	vertical-align: middle;
+}
+#header-info li.header-email {
+	font-size: 14px;
+	background: #363947;
+}
+#header-info li.header-email a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+}
+#header-info li.header-email a:hover {
+}
+#header-info p {
+	padding-right: 6px;
+	font-weight: bold;
+}
+#header-info p.header-tel {
+	font-size: 18px;
+	background: url(../img/icon_tel.png) 50% 40% no-repeat;
+	line-height: 26px;
+}
+#header-info p.header-open {
+	font-size: 14px;
+	background: url(../img/icon_open.png) 4% 0 no-repeat;
+	line-height: 20px;
+}
+#header-info p.header-open span {
+	font-size: 13px;
+	font-weight: normal;
+}
+
+header p.catch {
+	font-size: 14px;
+	color: #FFF;
+	background: #363947;
+	padding: 10px 0 10px 10px;
+}
+header p.catch a {
+	color: #FFF;
+}
+header p.catch a:hover {
+	color: #FC0;
+	text-decoration: none;
+}
+header p.holiday {
+	font-size: 18px;
+	font-weight: bold;
+	background: #FF6860;
+	padding: 15px 0 15px 10px;
+}
+header p.holiday a {
+	font-weight: bold;
+	color: #363947;
+}
+header p.holiday a:hover {
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+}
+
+header span.cal {
+	display: inline-block;
+	font-size:12px;
+    border-radius: 22px;
+    background:#FFF;
+    padding: 5px;
+    font-weight: bold;
+}
+
+/* パンくずリスト */
+#bread {
+	font-size: 12px;
+	line-height: 30px;
+}
+#bread a {
+	color: #363947;
+}
+
+/* サイド */
+#side p {
+	margin-bottom: 10px;
+}
+
+#side p a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+nav#menu h3 {
+	font-size: 14px;
+	color: #FFF;
+	background: #363947;
+	padding: 10px 0 10px 4px;
+}
+
+nav#menu ul {
+	font-size: 13px;
+	background: #F2F2F2;
+}
+nav#menu li {
+	border-bottom: #FFF solid 2px;
+}
+nav#menu li a {
+	display: block;
+	text-decoration: none;
+	color: #363947;
+	padding: 16px 0 15px 10px;
+}
+nav#menu li a:hover {
+	background: #BFE9EF;
+}
+
+/* お支払いについて */
+#aboutpay {
+}
+#aboutpay h2 {
+	font-size: 18px;
+	border-bottom: #363947 solid 2px;
+	margin: 0 0 10px 0;
+}
+#aboutpay h3.subtitle {
+	font-weight: bold;
+	border-left: #363947 solid 10px;
+	padding: 2px 6px;
+	margin: 0 0 4px 0;
+}
+#aboutpay hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 10px 0;
+  padding:0;
+}
+#aboutpay .left {
+	float: left;
+	width: 50%;
+	padding: 10px;
+	margin-bottom: 30px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#aboutpay .right {
+	float: right;
+	width: 50%;
+	padding: 10px;
+	margin-bottom: 10px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#aboutpay .account {
+	border: #CCC solid 1px;
+	padding: 10px;
+}
+#aboutpay .account h4,
+#aboutpay h4 {
+	font-weight: bold;
+}
+
+/* フッター */
+footer {
+	color: #FFF;
+	font-size: 12px;
+	background: #363947;
+	padding: 10px 10px 80px;
+	height: auto;
+	overflow: hidden;
+}
+footer ul {
+	float: left;
+}
+footer li {
+	display: inline;
+}
+footer li a {
+	color: #FFF;
+	text-decoration: none;
+}
+footer li a:hover {
+	text-decoration: underline;
+}
+small {
+	float: right;
+	text-align: right;
+}
+
+/* ページトップ */
+#page-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 80%;
+}
+#page-top a {
+    background: #666;
+    text-decoration: none;
+    color: #fff;
+    width: 40px;
+    padding: 10px 0;
+    text-align: center;
+    display: block;
+    border-radius: 9px;
+		opacity: 0.6;
+}
+#page-top a:hover {
+    text-decoration: none;
+    background: #333;
+}
+
+/* 価格改定 */
+.pchange{
+	display:inline-block;
+	text-decoration:underline;
+	float:right;
+	color:#FFF;
+	margin-right:10px;
+}
+.pchange a {
+	color:#FFF;
+}
+.popup {
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 9999;
+	opacity: 0;
+	visibility: hidden;
+	transition: .6s;
+}
+.popup.is-show {
+	opacity: 1;
+	visibility: visible;
+}
+.popup-inner {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%,-50%);
+	width: 80%;
+	max-width: 600px;
+	padding: 50px;
+	background-color: #fff;
+	z-index: 2;
+}
+.close-btn {
+	position: absolute;
+	right: 0;
+	top: 0;
+	width: 50px;
+	height: 50px;
+	line-height: 50px;
+	text-align: center;
+	cursor: pointer;
+	font-size:1.2rem;
+	font-weight: bold;
+	colo: #333;
+}
+.black-background {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0,0,0,.8);
+	z-index: 1;
+	cursor: pointer;
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	body {
+		margin: 0 10px;
+		background: #FFF;
+	}
+	#container {
+		width: 100%;
+		padding: 0;
+	}
+	#content {
+		width: 62.5%;
+	}
+	#side {
+		width: 31.25%;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	body {
+		margin: 0 10px;
+		background: #FFF;
+	}
+	#container {
+		width: 100%;
+		padding: 0;
+	}
+	#content {
+		width: 62.5%;
+	}
+	#side {
+		width: 31.25%;
+	}
+	
+	footer ul {
+		float: none;
+	}
+	footer small {
+		float: none;
+		text-align: left;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	body {
+		margin: 0 10px;
+		background: #FFF;
+	}
+	#container {
+		width: 100%;
+		padding: 0;
+	}
+	#content {
+		width: 100%;
+		float: none;
+	}
+	#side {
+		width: 100%;
+		float: none;
+	}
+	
+	header {
+		background: #F2F2F2;
+	}
+	#site {
+		width: 100%;
+		float: none;
+		background: #FFF;
+	}
+	header p.catch {
+		font-size: 13px;
+	}
+	
+	#side p {
+		text-align: center;
+	}
+	
+	#aboutpay .left {
+	float: none;
+	width: 100%;
+	margin-bottom: 10px;
+	}
+	#aboutpay .right {
+	float: none;
+	width: 100%;
+	margin-bottom: 30px;
+	}
+	
+	footer ul {
+		float: none;
+	}
+	footer small {
+		float: none;
+		text-align: left;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+}
+
+@media only screen and (max-width:480px) {
+	body {
+		margin: 0 10px;
+		background: #FFF;
+	}
+	#container {
+		width: 100%;
+		padding: 0;
+	}
+	#content {
+		width: 100%;
+		float: none;
+	}
+	#side {
+		width: 100%;
+		float: none;
+	}
+	
+	header {
+		background: #F2F2F2;
+	}
+	#site {
+		width: 100%;
+		float: none;
+		background: #FFF;
+	}
+	#header-info p.header-open {
+		font-size: 13px;
+		background: none;
+	}
+	header p.catch {
+		font-size: 12px;
+	}
+	
+	#side p {
+		text-align: center;
+	}
+	
+	#aboutpay .left {
+	float: none;
+	width: 100%;
+	margin-bottom: 10px;
+	}
+	#aboutpay .right {
+	float: none;
+	width: 100%;
+	margin-bottom: 30px;
+	}
+	
+	footer {
+		font-size: 10px;
+	}
+	footer ul {
+		float: none;
+	}
+	footer small {
+		float: none;
+		text-align: left;
+	}
+	
+	img {
+		max-width:100%;
+		height:auto;
+	}
+}
+

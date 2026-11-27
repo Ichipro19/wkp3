@@ -1,0 +1,194 @@
+@charset "UTF-8";
+
+/* 更新作業指示方法 */
+
+nav#hpflow2 {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#hpflow2 li {
+	float: left;
+}
+nav#hpflow2 li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#hpflow2 li a:hover {
+	color: #FC0;
+}
+
+#hpflow2 p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#hpflow2 h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #58BE89;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#hpflow2 .attention {
+	width: 100%;
+	height: auto;
+	padding: 10px;
+	font-size: 16px;
+	border: #FF6860 solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#hpflow2 .attention img {
+	float: left;
+	padding: 0 20px 0 6px;
+}
+#hpflow2 .attention span {
+	font-weight: bold;
+}
+
+#hpflow2 h3.subtitle {
+	font-weight: bold;
+	border-left: #58BE89 solid 10px;
+	padding: 4px 6px;
+	margin: 30px 0 4px 0;
+}
+#hpflow2 hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#hpflow2 .howto {
+	width: 100%;
+	margin: 10px 0 30px 0;
+	overflow: hidden;
+}
+#hpflow2 .howto .icon{
+	float: left;
+	width: 20%;
+	text-align: center;
+	padding: 0 10px;
+}
+#hpflow2 .howto .content {
+	float: left;
+	margin: 0;
+	width: 76%;
+	padding: 0;
+}
+#hpflow2 .howto .content h4 {
+	color: #58BE89;
+	font-weight: bold;
+}
+#hpflow2 .howto .content .example {
+	padding: 10px;
+	border: #FF6860 solid 1px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+#hpflow2 .contact {
+	width: 100%;
+	text-align: center;
+	margin-bottom: 40px;
+	font-size: 13px;
+}
+#hpflow2 .contact .sub {
+	font-size: 18px;
+	color: #58BE89;
+}
+#hpflow2 .contact a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#hpflow2 .contact .tel {
+	font-size: 16px;
+	font-weight: bold;
+	color: #FF6860;
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	
+	#hpflow2 .howto .icon{
+		width: 18%;
+	}
+	
+	#hpflow2 br.none {
+		display: none;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	
+	#hpflow2 .howto .icon{
+		width: 18%;
+	}
+	
+	#hpflow2 br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#hpflow2 p.catch {
+		text-align: left;
+		margin: 10px 6px;
+		font-size: 14px;
+	}
+	
+	#hpflow2 .howto .icon{
+		width: 18%;
+	}
+	
+	#hpflow2 br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	#hpflow2 p.catch {
+		text-align: left;
+		margin: 10px 6px;
+		font-size: 14px;
+	}
+	
+	#hpflow2 .howto {
+		margin: 10px 0 20px 0;
+	}
+	#hpflow2 .howto .icon{
+		float: none;
+		width: 100%;
+		text-align: left;
+	}
+	#hpflow2 .howto .content {
+		float: none;
+		width: 100%;
+	}
+	
+	#hpflow2 br.none {
+		display: none;
+	}
+}
+
+

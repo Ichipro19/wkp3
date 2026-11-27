@@ -1,0 +1,511 @@
+@charset "UTF-8";
+
+/* 名刺印刷 */
+
+nav#meishi {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#meishi li {
+	float: left;
+}
+nav#meishi li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#meishi li a:hover {
+	color: #FC0;
+}
+
+#meishi p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#meishi h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #33BFDB;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#meishi .yellow-head {
+	margin-bottom: 12px;
+	font-size: 12px;
+}
+
+#meishi h3.products {
+	font-size: 16px;
+	font-weight: bold;
+}
+
+#meishi .price {
+	width: 240px;
+	line-height: 60px;
+	border: #363947 solid 2px;
+	padding-left: 20px;
+	margin: 0 10px 30px 0;
+	float: left;
+	font-size: 18px;
+}
+
+#meishi .price .back {
+	color: #FFF;
+	font-size: 14px;
+	padding: 6px 10px;
+	background: #363947;
+}
+
+#meishi .sample {
+	float: left;
+	margin: 4px 0 16px 0;
+	padding: 4px 10px 10px 0;
+	text-align: center;
+}
+
+#meishi .contact {
+	border-top: #333 solid 1px;
+	border-bottom: #333 solid 1px;
+	padding: 10px 6px;
+	margin-right: 10px;
+	float: left;
+}
+#meishi .contact-btn a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#meishi .contact-btn span {
+	padding: 0 0 0 0.5em;
+	font-weight: bold;
+}
+
+#meishi .blue-head {
+	float: left;
+	width: 100px;
+	text-align: center;
+	background: #BFE9EF;
+	padding: 10px 0;
+}
+#meishi .p-info ul {
+	float: left;
+	margin: 0 0 10px 20px;
+	width: 480px;
+}
+#meishi .p-info li {
+	border-top: #CCC solid 1px;
+	padding: 10px 0;
+	font-weight: bold;
+}
+#meishi .p-info li.add {
+	font-weight: normal;
+	color: #666;
+}
+
+#meishi .easy-order {
+	width: 100%;
+	height: auto;
+	padding: 10px;
+	font-size: 16px;
+	border: #FF931E solid 2px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#meishi .easy-order img {
+	float: left;
+	padding: 0 20px 0 6px;
+}
+#meishi .easy-order span {
+	font-weight: bold;
+}
+
+#meishi h3.subtitle {
+	font-weight: bold;
+	border-left: #33BFDB solid 10px;
+	padding: 4px 6px;
+	margin: 30px 0 4px 0;
+}
+#meishi hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#meishi .detail {
+	float: left;
+	margin: 0 0 30px 20px;
+	width: 480px;
+}
+#meishi .detail p {
+	font-weight: bold;
+}
+#meishi img.icon {
+	padding-right: 1em;
+}
+#meishi p.send {
+	float: left;
+}
+#meishi .detail a {
+	font-weight: bold;
+	color: #FF931E;
+	text-decoration: none;
+}
+#meishi .detail a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+
+#meishi table {
+	width: 100%;
+	height: auto;
+	border-collapse: collapse;
+	margin: 0 0 10px;
+}
+#meishi table br.mb {
+	display: none;
+}
+#meishi table th {
+	width: 20%;
+	border: solid 2px #FF931E;
+	text-align: center;
+	vertical-align: middle;
+	font-weight: bold;
+}
+#meishi table td {
+	width: 80%;
+	padding: 8px 10px 8px 20px;
+	border: solid 2px #FF931E;
+	font-weight: bold;
+}
+#meishi table a {
+	font-weight: bold;
+	text-decoration: none;
+	color: #FF931E;
+}
+#meishi table a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+#meishi table td .mailfax {
+	width: 50%;
+	float: left;
+	padding: 10px 0 0 0;
+}
+#meishi table td .mailfax .faxnb {
+	font-size: 24px;
+	font-weight: bold;
+}
+#meishi table td .faxdl {
+	width: 50%;
+	float: right;
+	padding: 10px 0 0 0;
+}
+#meishi .mailfax a:hover img,
+#meishi .faxdl a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+#meishi .order-before {
+	width: 98%;
+	height: auto;
+	margin: 0 auto;
+	background: #F2F2F2;
+	padding: 10px;
+	overflow: hidden;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#meishi .order-before .note {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#meishi .order-before .contact-before {
+	background: #FFF;
+	overflow: hidden;
+	padding: 14px;
+}
+#meishi .order-before .contact-before p.mailtel {
+	float: left;
+	margin-right: 20px;
+	text-align: center;
+}
+
+#meishi .order-before .contact-before p.mailtel a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#meishi h3.products {
+		margin-top: 12px;
+		text-align: center;
+	}
+	#meishi .price {
+		float: none;
+		margin: 10px auto 20px;
+	}
+	
+	#meishi .sample {
+		float: none;
+	}
+	#meishi .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#meishi .contact-btn {
+		text-align: center;
+	}
+	
+	#meishi .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#meishi .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#meishi br.none {
+		display: none;
+	}
+	
+	#meishi .detail {
+	float: none;
+	margin: 0 0 30px 0;
+	width: 100%;
+	}
+	
+
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	#meishi h3.products {
+		margin-top: 12px;
+		text-align: center;
+	}
+	#meishi .price {
+		float: none;
+		margin: 10px auto 20px;
+	}
+	
+	#meishi .sample {
+		float: none;
+	}
+	#meishi .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#meishi .contact-btn {
+		text-align: center;
+	}
+	
+	#meishi .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#meishi .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#meishi br.none {
+		display: none;
+	}
+	
+	#meishi .detail {
+	float: none;
+	margin: 0 0 30px 0;
+	width: 100%;
+	}
+	
+	#meishi table td .mailfax {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+
+	#meishi table td .faxdl {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+	#meishi table br.mb {
+	display: inherit;
+	}
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#meishi p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#meishi h3.products {
+		margin-top: 12px;
+		text-align: center;
+	}
+	#meishi .price {
+		float: none;
+		margin: 10px auto 20px;
+	}
+	
+	#meishi .sample {
+		float: none;
+	}
+	#meishi .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#meishi .contact-btn {
+		text-align: center;
+	}
+	
+	#meishi .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#meishi .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#meishi br.none {
+		display: none;
+	}
+	
+	#meishi .detail {
+	float: none;
+	margin: 0 0 30px 0;
+	width: 100%;
+	}
+	
+	#meishi .detail .mb-color {
+		background-color: #F8F8F8;
+		overflow: hidden;
+	}
+	
+	#meishi table td .mailfax {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+
+	#meishi table td .faxdl {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+	#meishi table br.mb {
+	display: inherit;
+	}
+}
+
+@media only screen and (max-width:480px) {
+	#meishi p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#meishi h3.products {
+		margin-top: 12px;
+		text-align: center;
+	}
+	#meishi .price {
+		float: none;
+		margin: 10px auto 20px;
+	}
+	
+	#meishi .sample {
+		float: none;
+	}
+	#meishi .contact {
+		float: none;
+		text-align: center;
+		margin-right: 0;
+		margin-bottom: 10px;
+	}
+	#meishi .contact-btn {
+		text-align: center;
+	}
+	
+	#meishi .blue-head {
+		float: none;
+		margin-bottom: 10px;
+	}
+	#meishi .p-info ul {
+		float: none;
+		width: 100%;
+		margin: 0 0 10px 0;
+	}
+	
+	#meishi br.none {
+		display: none;
+	}
+	
+	#meishi .detail {
+	float: none;
+	margin: 0 0 30px 0;
+	width: 100%;
+	}
+	
+	#meishi .detail .mb-color {
+		background-color: #F8F8F8;
+		overflow: hidden;
+	}
+	
+	#meishi table td .mailfax {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+
+	#meishi table td .faxdl {
+	width: 100%;
+	float: none;
+	padding: 10px 0 0 0;
+	}
+	#meishi table br.mb {
+	display: inherit;
+	}
+	
+	#meishi .order-before .contact-before p.mailtel {
+	float: none;
+	margin-right: 0;
+	margin-bottom: 10px;
+	text-align: center;
+	}
+}
+
+

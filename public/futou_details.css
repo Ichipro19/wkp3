@@ -1,0 +1,266 @@
+@charset "UTF-8";
+
+/* 封筒印刷 */
+
+nav#futou {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#futou li {
+	float: left;
+}
+nav#futou li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#futou li a:hover {
+	color: #FC0;
+}
+
+#futou p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#futou h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #33BFDB;
+	line-height: 40px;
+	margin: 16px 0 0 0;
+}
+
+#futou .futou-head {
+	width: 100%;
+	margin:0;
+	overflow: hidden;
+	border-bottom: #33BFDB solid 2px;
+}
+#futou .futou {
+	float: left;
+	width: 42%;
+	height: 180px;
+	padding: 20px 40px;
+	background: #BFE9EF;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#futou .futou-summary {
+	float: right;
+	width: 58%;
+	height: 180px;
+	padding: 20px 40px;
+	background: #FDFDF7;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#futou .futou-summary h3 {
+	font-size: 16px;
+	font-weight: bold;
+}
+/*#futou .futou-add {
+	width: 100%;
+	background: #FDFDF7;
+	overflow: hidden;
+}
+#futou .futou-add p {
+	font-size: 12px;
+	margin: 16px 6px;
+	padding: 0 8px;
+	border-left: #33BFDB solid 8px;
+}*/
+
+#futou h4 {
+	clear: both;
+	background: #BFE9EF;
+	font-weight: bold;
+	padding: 8px;
+}
+
+#futou img.icon {
+	padding-right: 0.5em;
+}
+
+#futou table {
+	width: 100%;
+	height: auto;
+	border-collapse: collapse;
+	font-size: 12px;
+	border-bottom: #363947 solid 2px;
+}
+#futou table tr.bg {
+	background: #F2F2F2;
+}
+#futou table th {
+	border-bottom: #363947 solid 2px;
+	font-size: 11px;
+}
+
+#futou .text-r {
+	text-align: right;
+	padding-right: 4px;
+}
+
+#futou hr.hr-red {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #E60019;
+  margin:1em 0;
+  padding:0;
+}
+
+#futou .nav-btn {
+	width: 100%;
+	text-align: center;
+	margin: 30px 0 0 0;
+}
+#futou .nav-btn p {
+	padding: 4px 0;
+}
+#futou .nav-btn a {
+	text-decoration: none;
+	font-weight: bold;
+	color: #FF931E;
+}
+#futou .nav-btn a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+#futou .nav-btn a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#futou .nav-btn p.btn-back a {
+	font-size: 12px;
+	font-weight: normal;
+	color: #FFF;
+	background: #363947;
+	padding: 10px 12px;
+}
+#futou .nav-btn p.btn-back a:hover {
+	text-decoration: none;
+	background: #666;
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	
+	#futou .futou {
+	float: left;
+	width: 42%;
+	padding: 20px;
+	background: #BFE9EF;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+#futou .futou-summary {
+	float: right;
+	width: 58%;
+	padding: 20px;
+	background: #FDFDF7;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#futou p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#futou .futou {
+	float: left;
+	width: 42%;
+	padding: 20px;
+	background: #BFE9EF;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+#futou .futou-summary {
+	float: right;
+	width: 58%;
+	padding: 20px;
+	background: #FDFDF7;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+	
+	#futou .nav-btn {
+		padding-bottom: 20px;
+		border-bottom: #CCC solid 1px;
+	}
+
+}
+
+@media only screen and (max-width:480px) {
+	#futou p.catch {
+	text-align: left;
+	margin: 10px 6px;
+	font-size: 14px;
+	}
+	
+	#futou .futou {
+	float: left;
+	width: 42%;
+	padding: 20px;
+	background: #BFE9EF;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+#futou .futou-summary {
+	float: right;
+	width: 58%;
+	padding: 20px;
+	background: #FDFDF7;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+	}
+	
+	#futou .nav-btn {
+		padding-bottom: 20px;
+		border-bottom: #CCC solid 1px;
+	}
+}
+
+

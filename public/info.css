@@ -1,0 +1,176 @@
+@charset "UTF-8";
+
+/* インフォメーション：会社案内／お支払い方法／法令／お問い合わせ */
+
+#info h2 {
+	font-size: 16px;
+	background: #BFE9EF;
+	line-height: 40px;
+	margin: 0 0 16px 0;
+}
+
+#info h3.subtitle {
+	font-weight: bold;
+	border-left: #BFE9EF solid 10px;
+	padding: 4px 6px;
+	margin: 30px 0 4px 0;
+}
+#info hr.subtitle {
+	display:block;
+  height:1px;
+  border:0;   
+  border-top:1px solid #CCC;
+  margin:0 0 20px 0;
+  padding:0;
+}
+
+#info table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 0 0 10px;
+}
+#info table th {
+	width: 24%;
+	font-weight: normal;
+	text-align: left;
+	padding: 8px 10px;
+	border: solid 1px #CCC;
+	background: #EEE;
+	line-height: 1.6;
+}
+#info table td {
+	width: 76%;
+	padding: 8px 10px;
+	border: solid 1px #CCC;
+	line-height: 1.6;
+}
+
+#info table.law {
+	font-size: 13px;
+}
+
+#info .account {
+	width: 80%;
+	padding: 10px 20px;
+	margin-left: 10px;
+	border: #CCC solid 1px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#info .account h4 {
+	font-weight: bold;
+}
+
+#info .text {
+	padding: 0 10px 10px 10px;
+	line-height: 1.8;
+}
+
+#info .contact {
+	font-size: 24px;
+	padding: 0 10px 10px 10px;
+}
+
+#info img.icon {
+	padding-right: 0.5em;
+}
+
+#info a {
+	text-decoration: none;
+	color: #363947;
+}
+#info a:hover {
+	text-decoration: underline;
+	color: #33BFDB;
+}
+
+
+
+
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	#info .account {
+		width: 90%;
+		margin-left: 10px;
+	}
+	
+	#info br.none {
+		display: none;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	
+	#info .account {
+		width: 90%;
+		margin-left: 10px;
+	}
+	
+	#info table.law th, #info table.law td {
+		width: 94%;
+		display: block;
+		border-top: none;
+	}
+	#info table.law tr:first-child th {
+		border-top: solid 1px #CCC;
+	}
+
+	
+	#info br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#info .account {
+		width: 100%;
+		margin-left: 0;
+	}
+	
+	#info table.law th, #info table.law td {
+		width: 94%;
+		display: block;
+		border-top: none;
+	}
+	#info table.law tr:first-child th {
+		border-top: solid 1px #CCC;
+	}
+	
+	#info br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	
+	#info table, #info table.law {
+		font-size: 12px;
+	}
+	
+	#info .account {
+		width: 100%;
+		margin-left: 0;
+	}
+	
+	#info table.law th, #info table.law td {
+		width: 93%;
+		display: block;
+		border-top: none;
+	}
+	#info table.law tr:first-child th {
+		border-top: solid 1px #CCC;
+	}
+	
+	#info br.none {
+		display: none;
+	}
+}
+
+

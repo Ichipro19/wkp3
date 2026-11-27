@@ -1,0 +1,184 @@
+@charset "UTF-8";
+
+/* ホームページ更新の流れ */
+
+nav#hpflow {
+	overflow: hidden;
+	background-color: #363947;
+	font-size: 12px;
+}
+nav#hpflow li {
+	float: left;
+}
+nav#hpflow li a {
+	display: block;
+	color: #FFF;
+	text-decoration: none;
+	background: #363947;
+	width: auto;
+	padding: 6px 8px;
+}
+nav#hpflow li a:hover {
+	color: #FC0;
+}
+
+#hpflow p.catch {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.5;
+	margin: 10px 0;
+}
+
+#hpflow h2 {
+	font-size: 16px;
+	color: #FFF;
+	background: #58BE89;
+	line-height: 40px;
+	margin: 16px 0 16px 0;
+}
+
+#hpflow h3.subtitle {
+	font-weight: bold;
+	text-align: center;
+	border: #58BE89 solid 1px;
+	padding: 10px 6px;
+	margin: 20px 0 4px 0;
+}
+#hpflow h3.subtitle .flow-nb {
+	color: #58BE89;
+	font-size: 21px;
+	padding-right: 0.5em;
+	font-weight: bold;
+}
+
+#hpflow .up-flow {
+	width: 100%;
+	margin: 10px 0 30px 0;
+	overflow: hidden;
+}
+#hpflow .up-flow .icon{
+	float: left;
+	width: 20%;
+	text-align: center;
+	padding: 0 10px;
+}
+#hpflow .up-flow .content {
+	float: left;
+	margin: 0;
+	width: 76%;
+	padding: 10px 0;
+}
+
+#hpflow .up-flow .content p.link {
+	padding: 8px 0;
+}
+#hpflow .up-flow .content a {
+	text-decoration: none;
+	color: #58BE89;
+	font-weight: bold;
+}
+#hpflow .up-flow .content a:hover {
+	text-decoration: underline;
+	color: #363947;
+}
+
+#hpflow img.icon-arrow {
+	padding-right: 0.5em;
+	vertical-align: bottom;
+}
+
+#hpflow .down {
+	color: #58BE89;
+	font-size: 36px;
+	text-align: center;
+}
+
+#hpflow .contact {
+	width: 100%;
+	text-align: center;
+	margin-bottom: 40px;
+	font-size: 13px;
+}
+#hpflow .contact .sub {
+	font-size: 18px;
+	color: #58BE89;
+}
+#hpflow .contact a:hover img {
+	opacity: 0.7;
+  filter: alpha(opacity=70);
+  -ms-filter: "alpha(opacity=70)";
+}
+#hpflow .contact .tel {
+	font-size: 16px;
+	font-weight: bold;
+	color: #FF6860;
+}
+
+
+
+@media only screen and (min-width:769px) and (max-width:979px) {
+	
+	#hpflow .up-flow .icon{
+		width: 18%;
+	}
+	
+	#hpflow br.none {
+		display: none;
+	}
+}
+
+@media only screen and (min-width:601px) and (max-width:768px) {
+	
+	#hpflow .up-flow .icon{
+		width: 18%;
+	}
+	
+	#hpflow br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (min-width:481px) and (max-width:600px) {
+	#hpflow p.catch {
+		text-align: left;
+		margin: 10px 6px;
+		font-size: 14px;
+	}
+	
+	#hpflow .up-flow .icon{
+		width: 18%;
+	}
+	
+	#hpflow br.none {
+		display: none;
+	}
+	
+}
+
+@media only screen and (max-width:480px) {
+	#hpflow p.catch {
+		text-align: left;
+		margin: 10px 6px;
+		font-size: 14px;
+	}
+	
+	#hpflow .up-flow {
+		margin: 10px 0 10px 0;
+	}
+	#hpflow .up-flow .icon{
+		float: none;
+		width: 100%;
+		text-align: left;
+	}
+	#hpflow .up-flow .content {
+		float: none;
+		width: 100%;
+	}
+	
+	#hpflow br.none {
+		display: none;
+	}
+}
+
+
