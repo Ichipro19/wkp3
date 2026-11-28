@@ -10,7 +10,7 @@ function doPostCart(fmobj){
 			fmobj.appendChild(tokenInput);
 		}
 	}
-	fmobj.action = "/cart/add";
+	fmobj.action = "cart/add";
 	fmobj.method = "post";
 	fmobj.submit();
 }
