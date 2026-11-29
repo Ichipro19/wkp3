@@ -13,6 +13,11 @@
     <script src="{{ asset('js/smoothScroll.js') }}"></script>
     <script src="{{ asset('js/magnific-popup.min.js') }}"></script>
     <script src="{{ asset('js/popup.js') }}"></script>
+    <script>
+        $(function () {
+            $('.popup-img').magnificPopup({ type: 'image' });
+        });
+    </script>
 @endpush
 
 @section('content')

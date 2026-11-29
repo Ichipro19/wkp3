@@ -26,4 +26,15 @@ class ExampleTest extends TestCase
         $response->assertSee('チェーンストア統一伝票のご注文');
         $response->assertDontSee('宅配袋のご注文');
     }
+
+    public function test_multi_page_image_modal_popup(): void
+    {
+        $response = $this->get('/multi.html');
+
+        $response->assertStatus(200);
+        $response->assertSee('magnific-popup.css');
+        $response->assertSee('magnific-popup.min.js');
+        $response->assertSee("$('.popup-img').magnificPopup({ type: 'image' });", false);
+        $response->assertSee('class="popup-img"', false);
+    }
 }
