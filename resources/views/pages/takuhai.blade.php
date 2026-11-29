@@ -165,7 +165,7 @@
 			単価：<span class="red">＠31.5円</span><br>
 			送料：<span class="red">無料<span class="small">（沖縄・離島除く）</span></span></p>
 		</div><!-- end.details -->
-		<div class="add-cart both"><
+		<div class="add-cart both">
 			<p class="price">3,150円<span class="small gry">（税別）</span></p>
 			<form action="{{ route('cart.add') }}" method="POST">
 			@csrf

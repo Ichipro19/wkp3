@@ -37,4 +37,13 @@ class ExampleTest extends TestCase
         $response->assertSee("$('.popup-img').magnificPopup({ type: 'image' });", false);
         $response->assertSee('class="popup-img"', false);
     }
+
+    public function test_takuhai_page_does_not_have_stray_bracket(): void
+    {
+        $response = $this->get('/takuhai.html');
+
+        $response->assertStatus(200);
+        $response->assertDontSee('<div class="add-cart both"><', false);
+        $response->assertSee('<div class="add-cart both">', false);
+    }
 }
