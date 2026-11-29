@@ -14,7 +14,7 @@
 @section('content')
 <!-- 600px -->
 
-<p><a href="{{ route('home') }}"><img src="{{ asset('img/banner_meishi.gif') }}" width="600px" height="160px" alt="名刺無料サンプルキャンペーン" style="border:1px solid #CCC"></a></p>
+<p><a href="{{ route('page.show', ['page' => 'lp']) }}"><img src="{{ asset('img/banner_meishi.gif') }}" width="600px" height="160px" alt="名刺無料サンプルキャンペーン" style="border:1px solid #CCC"></a></p>
 
 <h2>｜印刷｜</h2>
 <p id="data-free"><img src="{{ asset('img/top_print.png') }}" width="600" height="68" alt="版下データ作成無料・完全オーダーOK！"></p>

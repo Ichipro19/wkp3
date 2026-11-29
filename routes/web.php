@@ -7,8 +7,16 @@ use App\Http\Controllers\PageController;
 use App\Http\Controllers\AdminLoginController;
 use App\Http\Controllers\AdminHolidayController;
 use App\Http\Middleware\EnsureHolidayAdministrator;
+use App\Http\Controllers\SampleCampaignController;
 
 Route::get('/', [PageController::class, 'index'])->name('home');
+
+Route::post('/lp/submit', [SampleCampaignController::class, 'submit'])->name('lp.submit');
+Route::get('/lp/confirm', [SampleCampaignController::class, 'confirm'])->name('lp.confirm');
+Route::get('/lp/preview/{token}/{key}', [SampleCampaignController::class, 'preview'])->name('lp.preview');
+Route::post('/lp/back', [SampleCampaignController::class, 'back'])->name('lp.back');
+Route::post('/lp/complete', [SampleCampaignController::class, 'complete'])->name('lp.complete');
+Route::get('/lp/thanks', [SampleCampaignController::class, 'thanks'])->name('lp.thanks');
 
 // カート機能
 Route::prefix('cart')->name('cart.')->group(function () {
