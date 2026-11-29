@@ -46,4 +46,13 @@ class ExampleTest extends TestCase
         $response->assertDontSee('<div class="add-cart both"><', false);
         $response->assertSee('<div class="add-cart both">', false);
     }
+
+    public function test_payment_page_shipping_description(): void
+    {
+        $response = $this->get('/payment.html');
+
+        $response->assertStatus(200);
+        $response->assertSee('全国一律￥370（税別） 6箱まで梱包可能です。6箱を超える場合は実費ご負担となります。');
+        $response->assertDontSee('クロネコＤＭ便');
+    }
 }

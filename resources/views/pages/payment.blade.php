@@ -71,8 +71,7 @@
 <h3 class="subtitle" id="shipping">配送について</h3>
 <hr class="subtitle">
 
-<p class="text"><span class="listmark">&#9654;</span> <span class="bold">名刺印刷</span><br>全国送料無料です。（クロネコＤＭ便）<br>
-宅配便（別費用）ご希望の場合は、事前にお問合せ下さい。</p>
+<p class="text"><span class="listmark">&#9654;</span> <span class="bold">名刺印刷</span><br>全国一律￥370（税別） 6箱まで梱包可能です。6箱を超える場合は実費ご負担となります。</p>
 	
 <p class="text"><span class="listmark">&#9654;</span> <span class="bold">封筒印刷・消耗品</span><br>
 全国送料無料です。（沖縄・離島除く）</p>
