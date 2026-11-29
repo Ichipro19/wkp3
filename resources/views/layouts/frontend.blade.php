@@ -24,7 +24,7 @@
 
 <header>
     <div id="site">
-        <aside>名刺・封筒印刷／消耗品／ホームページ</aside>
+        <aside>@hasSection('header_aside')@yield('header_aside')@else{{ request()->routeIs('home') || request()->is('/') ? '名刺印刷・封筒印刷／宅配袋・A4プリンタ帳票カット紙・チェーンストア統一伝票／HP更新' : (request()->route('page') === 'meishi' || request()->is('meishi*') ? '名刺印刷が安い！今なら名刺サンプル作成無料キャンペーン中です！版下制作無料！' : (request()->route('page') === 'lp' || request()->is('lp*') ? 'ウィズキッドプロジェクトの期間限定！名刺サンプル無料作成キャンペーン' : '名刺・封筒印刷／消耗品／ホームページ')) }}@endif</aside>
         <h1><a href="{{ route('home') }}"><img src="{{ asset('img/wkp_logo.png') }}" width="260" height="60" alt="ウィズキッドプロジェクト Whiz Kid Project"></a></h1>
     </div>
     <aside id="header-info">

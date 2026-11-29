@@ -18,7 +18,7 @@
 
         <h1>ウィズキッドプロジェクトの期間限定！名刺サンプル無料作成キャンペーン</h1>
         <img src="{{ asset('img/lp/meishi_campaign_title.gif') }}" width="960px" height="235px"
-             名刺サンプル無料キャンペーン="名刺サンプル無料キャンペーン" alt=""/></header><!-- end header -->
+             alt="名刺サンプル無料キャンペーン"/></header><!-- end header -->
 
 
     <div id="lp">

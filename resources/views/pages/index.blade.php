@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 
 @section('title', '名刺印刷・封筒印刷・宅配袋・A4プリンタ帳票カット紙ならウィズキッド')
+@section('header_aside', '名刺印刷・封筒印刷／宅配袋・A4プリンタ帳票カット紙・チェーンストア統一伝票／HP更新')
 @section('content_class', 'top')
 
 @push('css')

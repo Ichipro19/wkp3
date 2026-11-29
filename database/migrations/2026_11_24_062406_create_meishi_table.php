@@ -35,8 +35,6 @@ return new class extends Migration
             $table->boolean('active')->default(true);
             $table->dateTime('created')->nullable();
             $table->dateTime('modified')->nullable();
-
-            $table->primary(['id']);
         });
     }
 

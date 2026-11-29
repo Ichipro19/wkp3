@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 
 @section('title', '名刺印刷が安い！版下制作無料の格安名刺印刷ならウィズキッド')
+@section('header_aside', '名刺印刷が安い！今なら名刺サンプル作成無料キャンペーン中です！版下制作無料！')
 @section('content_class', 'printing')
 
 @push('css')
