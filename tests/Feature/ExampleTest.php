@@ -17,4 +17,13 @@ class ExampleTest extends TestCase
 
         $response->assertStatus(200);
     }
+
+    public function test_chainstoretoitsu_page_heading(): void
+    {
+        $response = $this->get('/chainstoretoitsu.html');
+
+        $response->assertStatus(200);
+        $response->assertSee('チェーンストア統一伝票のご注文');
+        $response->assertDontSee('宅配袋のご注文');
+    }
 }

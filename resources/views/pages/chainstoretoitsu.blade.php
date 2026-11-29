@@ -170,7 +170,7 @@
 		<span class="small">※商品は、メーカー直送となります。請求書はメールにてご送付いたします。<br>※請求書の郵送ご希望の場合は、ご注文時にお申し付け下さい。</span></p>
 	</div>
 
-<h2 id="order" class="both">｜宅配袋のご注文</h2>
+<h2 id="order" class="both">｜チェーンストア統一伝票のご注文</h2>
 
 <div class="attention">
 <p><img src="{{ asset('img/icon_box.png') }}" alt="">ご注文は<span class="org bold">１箱</span>から<span class="org bold">全国送料無料</span>です！<span class="small">（沖縄・離島除く）</span></p>
