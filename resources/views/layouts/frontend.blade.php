@@ -39,7 +39,9 @@
     <p class="catch both"><a href="{{ route('order') }}" style="color:#FFF">消耗品</a>で経費削減のお手伝い。どこよりも安くお届けします。全国送料無料！
         <span class="pchange"><a href="{{ asset('pdf/price_revision.pdf') }}" target="_blank">価格改定のお願い</a></span></p>
 
-    @php($publicHoliday = app(\App\Services\HolidayService::class)->getPublicHoliday())
+    @php
+        $publicHoliday = app(\App\Services\HolidayService::class)->getPublicHoliday();
+    @endphp
     @if($publicHoliday)
     <p class="holiday both"><a href="{{ url('/holiday') }}">{{ $publicHoliday->title }} &gt;&gt;</a>　
         @foreach([[$publicHoliday->date_from, $publicHoliday->date_to], [$publicHoliday->date_from_2, $publicHoliday->date_to_2]] as [$from, $to])
@@ -101,7 +103,21 @@
     </nav>
 </div><!-- end#side -->
 @endif
-@include('cart.payment-info')
+@if(View::hasSection('payment_info'))
+    @yield('payment_info')
+@else
+    @php
+        $currentPage = request()->route('page');
+        $pagesWithPayment = ['meishi', 'futou', 'chainstoretoitsu', 'multi', 'takuhai', 'oadenpyo'];
+        $showPayment = in_array($currentPage, $pagesWithPayment, true)
+            || request()->routeIs('order')
+            || request()->is('order*')
+            || request()->is('cart*');
+    @endphp
+    @if($showPayment)
+        @include('cart.payment-info')
+    @endif
+@endif
 
 <footer>
     <ul>
