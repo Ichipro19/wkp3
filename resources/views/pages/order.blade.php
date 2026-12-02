@@ -17,18 +17,6 @@
 
             {{-- 1. チェーンストア統一伝票 (Category 2) --}}
             <h3 class="oa-supply">｜チェーンストア統一伝票</h3>
-            <br>
-            <h4 style="margin-top:10px;width:100%;background-color: dodgerblue;color:white;padding:3px 0px;text-align: center">
-                価格改定のお知らせ（2026年7月1日受付分より）</h4>
-            <div style="padding:5px;border:2px solid dodgerblue;margin:0px auto">
-                <p>
-                    手書用＜NOあり＞　　　　 ￥6,490　→　<span class="bold red">￥7,150</span>（税別）<br>
-                    タイプ用＜NOなし＞　　　 ￥5,280　→　<span class="bold red">￥5,810</span>（税別）<br>
-                    タイプ用１型＜NOなし＞　 ￥5,435　→　<span class="bold red">￥5,980</span>（税別）<br>
-                    ターンアラウンド用１型　　￥5,280　→　<span class="bold red">￥5,810</span>（税別）<br>
-                    ターンアラウンド用２型　　￥5,280　→　<span class="bold red">￥5,810</span>（税別）<br>
-                </p>
-            </div>
             <table>
                 <tr>
                     <th style="width:100px"></th>
@@ -67,21 +55,6 @@
 
             {{-- 2. A4プリンタ帳票 カット紙（マルチタイプ帳票） (Category 3) --}}
             <h3 class="oa-supply">｜A4プリンタ帳票 カット紙（マルチタイプ帳票）</h3>
-            <br>
-            <h4 style="margin-top:10px;width:100%;background-color: dodgerblue;color:white;padding:3px 0px;text-align: center">
-                価格改定のお知らせ（2026年5月1日受付分より）</h4>
-            <div style="padding:5px;border:2px solid dodgerblue;margin:0px auto">
-                <p>
-                    穴なしタイプ　2分割＜白地＞　　　　￥3,520　→　<span class="bold red">￥3,900</span>（税別）　業務用：￥6,600　→　<span class="bold red">￥7,300</span>（税別）<br>
-                    穴なしタイプ　3分割＜白地＞　　　　￥3,520　→　<span class="bold red">￥3,900</span>（税別）　業務用：￥6,600　→　<span class="bold red">￥7,300</span>（税別）<br>
-                    <br>
-                    穴付きタイプ　4穴2分割＜白地＞　　￥3,740　→　<span class="bold red">￥4,100</span>（税別）　業務用：￥7,150　→　<span class="bold red">￥7,900</span>（税別）<br>
-                    穴付きタイプ　4穴2分割＜カラー＞　￥4,620　→　<span class="bold red">￥5,100</span>（税別）　業務用：￥8,800　→　<span class="bold red">￥9,700</span>（税別）<br>
-                    穴付きタイプ　6穴3分割＜白地＞　　￥3,740　→　<span class="bold red">￥4,100</span>（税別）　業務用：￥7,150　→　<span class="bold red">￥7,900</span>（税別）<br>
-                    穴付きタイプ　6穴3分割＜カラー＞　￥4,620　→　<span class="bold red">￥5,100</span>（税別）　業務用：￥8,800　→　<span class="bold red">￥9,700</span>（税別）<br>
-                </p>
-            </div>
-            <br>
             <table>
                 <tr>
                     <th style="width:100px"></th>
@@ -125,18 +98,6 @@
                 <p>宅配袋のご注文は<span class="org">２包み</span>からとなります。組み合わせは<span class="org">自由</span>です。
                 <span class="small smpbr">例）PETフィルムLサイズ1包み+白無地Sサイズ1包み</span></p>
             </div>
-            <br>
-            <h4 style="width:100%;background-color: dodgerblue;color:white;padding:3px 0px;text-align: center">
-                価格改定のお知らせ（2026年4月15日受付分より）</h4>
-            <div style="padding:5px;border:2px solid dodgerblue;margin:0px auto">
-                <p>白無地　Lサイズ　￥3,600　→　<span class="bold red">￥3,950</span>（税別）<br>
-                    白無地　Sサイズ　￥2,880　→　<span class="bold red">￥3,150</span>（税別）<br>
-                    <br>
-                    PET貼　Lサイズ　￥4,400　→　<span class="bold red">￥4,850</span>（税別）<br>
-                    PET貼　Sサイズ　￥3,550　→　<span class="bold red">￥3,900</span>（税別）<br>
-                </p>
-            </div>
-            <br>
             <table>
                 <tr>
                     <th style="width:100px"></th>

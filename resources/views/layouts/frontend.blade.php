@@ -36,8 +36,7 @@
         <p class="header-open">営業時間 9：00〜18：00／定休日：土日祝<br><span>商品は平日のみの出荷です。</span></p>
     </aside><!-- end aside#header-info -->
 
-    <p class="catch both"><a href="{{ route('order') }}" style="color:#FFF">消耗品</a>で経費削減のお手伝い。どこよりも安くお届けします。全国送料無料！
-        <span class="pchange"><a href="{{ asset('pdf/price_revision.pdf') }}" target="_blank">価格改定のお願い</a></span></p>
+    <p class="catch both"><a href="{{ route('order') }}" style="color:#FFF">消耗品</a>で経費削減のお手伝い。どこよりも安くお届けします。全国送料無料！</p>
 
     @php
         $publicHoliday = app(\App\Services\HolidayService::class)->getPublicHoliday();

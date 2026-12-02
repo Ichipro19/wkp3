@@ -55,4 +55,17 @@ class ExampleTest extends TestCase
         $response->assertSee('全国一律￥370（税別） 6箱まで梱包可能です。6箱を超える場合は実費ご負担となります。');
         $response->assertDontSee('クロネコＤＭ便');
     }
+
+    public function test_price_revision_notices_are_removed(): void
+    {
+        $response = $this->get('/');
+        $response->assertStatus(200);
+        $response->assertDontSee('価格改定のお願い');
+        $response->assertDontSee('価格改定のお知らせ');
+
+        $responseOrder = $this->get('/order.html');
+        $responseOrder->assertStatus(200);
+        $responseOrder->assertDontSee('価格改定のお願い');
+        $responseOrder->assertDontSee('価格改定のお知らせ');
+    }
 }
