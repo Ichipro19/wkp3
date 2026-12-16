@@ -194,7 +194,7 @@ class AdminOrderTest extends TestCase
         $url = html_entity_decode($m[1]);
         $this->assertStringStartsWith('mailto:yamada%40alpha.example?subject=', $url);
         parse_str(substr($url, strpos($url, '?') + 1), $query);
-        $this->assertStringContainsString('商品発送のご連絡', rawurldecode($query['subject']));
+        $this->assertStringContainsString('【Whiz Kid Project】商品発送のご連絡', rawurldecode($query['subject']));
         $this->assertStringContainsString('A001', rawurldecode($query['subject']));
         $body = rawurldecode($query['body']);
         $this->assertStringContainsString('株式会社アルファ', $body);

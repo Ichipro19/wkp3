@@ -205,6 +205,7 @@ class AdminOrderController extends Controller
     public static function shippingMailto(object $order, $items): string
     {
         $payments = config('order.payment');
+        $shopName = config('order.from_name', 'Whiz Kid Project');
         $lines = [
             trim(($order->company ?? '')),
             trim(($order->busho ?? '').'　'.($order->tanto ?? '')).' 様',
@@ -233,7 +234,7 @@ class AdminOrderController extends Controller
         $lines[] = 'E-mail: n_iso@wkp.co.jp';
 
         return 'mailto:'.rawurlencode((string) $order->mail)
-            .'?subject='.rawurlencode('【ワークパック】商品発送のご連絡（ご注文番号：'.$order->sal_no.'）')
+            .'?subject='.rawurlencode('【'.$shopName.'】商品発送のご連絡（ご注文番号：'.$order->sal_no.'）')
             .'&body='.rawurlencode(implode("\r\n", $lines));
     }
 }
