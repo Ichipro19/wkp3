@@ -8,14 +8,7 @@
     <link rel="stylesheet" href="{{ asset('css/admin-holidays.css') }}">
 </head>
 <body>
-<header class="admin-header">
-    <div class="admin-brand"><img src="{{ asset('img/admin-logo.gif') }}" alt="WKP System Manager"></div>
-    <nav class="admin-nav" aria-label="管理メニュー">
-        <a class="active" href="{{ route('admin.holidays.index') }}" aria-current="page">休日管理</a>
-        <a href="{{ route('home') }}" target="_blank" rel="noopener">公開サイト</a>
-        <form method="post" action="{{ route('logout') }}">@csrf <button type="submit">ログアウト</button></form>
-    </nav>
-</header>
+@include('admin.partials.nav', ['active' => 'holidays'])
 <main class="admin-main">
     <h1>休日管理</h1>
     @if(session('status'))<p class="message" role="status">{{ session('status') }}</p>@endif

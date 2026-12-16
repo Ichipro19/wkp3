@@ -20,7 +20,9 @@
 │   ├── .env               # 本番専用設定ファイル
 │   └── public/            # 本番 Web 公開ディレクトリ
 │
-└── www/                   # 現行の公開ディレクトリ（リリース時にバックアップ退避）
+└── www/                   # さくら標準の公開ディレクトリ（リネーム不可・コンパネ設定は / のまま）
+    ├── .htaccess          # /app/ への内部転送（リライト）設定を記述
+    ├── app                # 本番公開用シンボリックリンク（-> /home/wkp/wkp3_app/public）
     └── review             # テスト公開用シンボリックリンク（-> /home/wkp/wkp3_dev/public）
 ```
 
@@ -34,7 +36,7 @@
    - ビルド成果物（`public/build`）の SFTP 転送
    - ディレクトリ権限設定 & ストレージリンク作成
 4. **データベースの準備・移行**
-5. **公開ディレクトリ（`www`）の切り替え**
+5. **本番公開の切り替え**（`www/app` シンボリックリンク作成 & `www/.htaccess` 内部転送設定）
 6. **リリース後の動作確認**
 7. **リリース後の Git ブランチ初期設定（`develop` 作成）**
 
@@ -219,25 +221,50 @@ php artisan view:cache
 
 ## 6. 本番公開の切り替え
 
-現行サイトから新システム（`wkp3_app`）への公開切り替えを行います。
+さくらインターネットの仕様上、`/home/wkp/www` 自体はリネーム・削除ができず、またコントロールパネルで公開フォルダを `/app` に変更すると内部リダイレクトループ（500 エラー）が発生します。
+そのため、**コントロールパネルの Web 公開フォルダは `/` のまま維持し、`www/app` へのシンボリックリンク作成と `www/.htaccess` の内部転送（リライト）** によって本番切り替えを行います。
 
-### 切り替え手順（`/home/wkp/www` の差し替え）
-
-さくらインターネットの標準構成では `/home/wkp/www` が Web 公開ルートとなります。
-現行の `www` を退避し、`wkp3_app/public` へのシンボリックリンクに切り替えます。
+### 6-1. 本番用シンボリックリンクの作成と `.htaccess` のバックアップ（SSH）
 
 ```sh
 cd /home/wkp
 
-# 1. 現行 www をリネーム退避（バックアップ）
-mv www www_old_`date +%Y%m%d`
+# 1. www 配下に本番用（wkp3_app/public）へのシンボリックリンクを作成
+ln -s /home/wkp/wkp3_app/public /home/wkp/www/app
+ls -ld /home/wkp/www/app
 
-# 2. wkp3_app/public へのシンボリックリンクとして www を作成
-ln -s /home/wkp/wkp3_app/public /home/wkp/www
+# 2. 現行の www/.htaccess をバックアップ
+cp /home/wkp/www/.htaccess /home/wkp/www_htaccess_backup
+```
 
-# 3. テスト環境用の /review リンクを維持する場合（必要に応じて）
-# 本番の public 配下に review リンクを作成してテスト環境へのアクセスを継続
-ln -s /home/wkp/wkp3_dev/public /home/wkp/wkp3_app/public/review
+### 6-2. `/home/wkp/www/.htaccess` の設定変更
+
+`/home/wkp/www/.htaccess` を編集し、`www` ありへの統一リダイレクトを維持しつつ、`/.well-known/`・`/review`・`/app` 以外のリクエストを `/app/` へ内部転送するように設定します。
+また、旧サイト用の PHP 実行設定（`Action myphp-script` / `AddHandler`）はコメントアウトします。
+
+```apache
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # www ありへ統一
+    RewriteCond %{REQUEST_URI} !^/robots.txt$
+    RewriteCond %{REQUEST_URI} !^/404error.html$
+    RewriteCond %{HTTP_HOST} !^www\. [NC]
+    RewriteCond %{HTTP:X-SAKURA-FORWARDED-FOR} ^$
+    RewriteRule ^(.*)$ https://www.wkp.co.jp/$1 [R=301,L]
+
+    # 除外対象（SSL更新・テスト環境・ループ防止の /app 自身）
+    RewriteCond %{REQUEST_URI} !^/\.well-known/
+    RewriteCond %{REQUEST_URI} !^/review(/|$)
+    RewriteCond %{REQUEST_URI} !^/app(/|$)
+
+    # それ以外をすべて /app/ へ内部転送（URLは変わらない）
+    RewriteRule ^(.*)$ /app/$1 [L]
+</IfModule>
+
+# 旧サイト用のPHP設定はコメントアウト
+# Action myphp-script /bin/php.cgi
+# AddHandler myphp-script .php .html
 ```
 
 ---
@@ -278,18 +305,15 @@ ln -s /home/wkp/wkp3_dev/public /home/wkp/wkp3_app/public/review
 
 ## 8. 万が一のロールバック（切り戻し）手順
 
-予期せぬ重大な不具合が発生した場合は、以下の手順で即座に旧環境へ切り戻します。
+予期せぬ重大な不具合が発生した場合は、バックアップしておいた `.htaccess` を元に戻すことで即座に旧環境へ切り戻せます。
 
 ```sh
 cd /home/wkp
 
-# 1. シンボリックリンク www を削除
-rm /home/wkp/www
+# 1. バックアップから現行の www/.htaccess を復元
+cp /home/wkp/www_htaccess_backup /home/wkp/www/.htaccess
 
-# 2. 退避していた旧 www を元に戻す
-mv /home/wkp/www_old_YYYYMMDD /home/wkp/www
-
-# 3. データベースの復旧（必要に応じてバックアップからインポート）
+# 2. データベースの復旧（必要に応じてバックアップからインポート）
 ```
 
 ---

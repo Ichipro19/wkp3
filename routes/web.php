@@ -6,6 +6,7 @@ use App\Http\Controllers\HolidayController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\AdminLoginController;
 use App\Http\Controllers\AdminHolidayController;
+use App\Http\Controllers\AdminOrderController;
 use App\Http\Middleware\EnsureHolidayAdministrator;
 use App\Http\Controllers\SampleCampaignController;
 
@@ -52,6 +53,8 @@ Route::get('/login', [AdminLoginController::class, 'show'])->name('login');
 Route::post('/login', [AdminLoginController::class, 'login'])->middleware('throttle:5,1')->name('login.submit');
 Route::post('/logout', [AdminLoginController::class, 'logout'])->middleware('auth')->name('logout');
 Route::prefix('admin')->name('admin.')->middleware(['auth', EnsureHolidayAdministrator::class])->group(function () {
+    Route::get('/orders', [AdminOrderController::class, 'index'])->name('orders.index');
+    Route::get('/orders/export', [AdminOrderController::class, 'export'])->name('orders.export');
     Route::get('/holiday', [AdminHolidayController::class, 'index'])->name('holidays.index');
     Route::post('/holiday', [AdminHolidayController::class, 'store'])->name('holidays.store');
     Route::put('/holiday/{holiday}', [AdminHolidayController::class, 'update'])->name('holidays.update');
