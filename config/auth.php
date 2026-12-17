@@ -114,4 +114,16 @@ return [
 
     'password_timeout' => env('AUTH_PASSWORD_TIMEOUT', 10800),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Two Factor Authentication Settings
+    |--------------------------------------------------------------------------
+    */
+    'two_factor' => [
+        'from_address' => env('AUTH_2FA_FROM_ADDRESS', 'wsys@wkp.co.jp'),
+        'from_name' => env('AUTH_2FA_FROM_NAME', 'WKPシステム'),
+        'expiry_minutes' => (int) env('AUTH_2FA_EXPIRY_MINUTES', 10),
+        'max_attempts' => (int) env('AUTH_2FA_MAX_ATTEMPTS', 5),
+    ],
+
 ];

@@ -51,6 +51,10 @@ Route::get('/holiday', [HolidayController::class, 'show'])->name('holiday.show')
 // 管理画面
 Route::get('/login', [AdminLoginController::class, 'show'])->name('login');
 Route::post('/login', [AdminLoginController::class, 'login'])->middleware('throttle:5,1')->name('login.submit');
+Route::get('/login/two-factor', [AdminLoginController::class, 'showTwoFactor'])->name('login.two_factor');
+Route::post('/login/two-factor', [AdminLoginController::class, 'verifyTwoFactor'])->middleware('throttle:10,1')->name('login.two_factor.verify');
+Route::post('/login/two-factor/resend', [AdminLoginController::class, 'resendTwoFactor'])->middleware('throttle:3,1')->name('login.two_factor.resend');
+Route::get('/login/two-factor/cancel', [AdminLoginController::class, 'cancelTwoFactor'])->name('login.two_factor.cancel');
 Route::post('/logout', [AdminLoginController::class, 'logout'])->middleware('auth')->name('logout');
 Route::prefix('admin')->name('admin.')->middleware(['auth', EnsureHolidayAdministrator::class])->group(function () {
     Route::get('/orders', [AdminOrderController::class, 'index'])->name('orders.index');
