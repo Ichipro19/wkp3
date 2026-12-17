@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Services\OrderService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Schema;
 use Tests\TestCase;
@@ -140,5 +141,23 @@ class OrderTest extends TestCase
         $saleNumber = DB::table('sales')->value('sal_no');
         $this->get(route('cart.complete'))->assertOk()->assertViewHas('salno', $saleNumber)
             ->assertViewHas('cart')->assertViewHas('totals');
+    }
+
+    public function test_order_logs_info_with_sale_number_and_customer_id(): void
+    {
+        Mail::shouldReceive('raw')->once();
+        Log::shouldReceive('info')->once()->withArgs(function ($message, $context) {
+            return $message === '注文完了'
+                && !empty($context['sal_no'])
+                && !empty($context['customer_id'])
+                && $context['total'] === 220;
+        });
+
+        $customer = ['company' => '会社', 'tanto' => '担当', 'yubin' => '123-4567', 'todofuken' => '東京都', 'jusho' => '住所', 'tel' => '03-1234-5678', 'fax' => '03-1234-5678', 'mail' => 'customer@example.com', 'payment' => '1', 'kojin' => '1'];
+        $items = [
+            ['shohin_id' => 1, 'shohin_name' => '商品', 'suryo' => 1, 'tanka' => 100, 'syokei' => 100],
+        ];
+        $service = app(OrderService::class);
+        $service->place('a0b1c2d3-1111-4444-8888-123456789abc', $customer, $items, 200, 20, 0, 220);
     }
 }

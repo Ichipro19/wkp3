@@ -33,8 +33,9 @@ class OrderService
             }
         }
 
+        $customerId = null;
         try {
-            $created = $connection->transaction(function () use ($connection, $mysql, $saleNumber, $customer, $items, $tax, $shipping, $total) {
+            $created = $connection->transaction(function () use ($connection, $mysql, $saleNumber, $customer, $items, $tax, $shipping, $total, &$customerId) {
                 $now = now();
                 $sales = $connection->table('sales')->where('sal_no', $saleNumber);
                 if ($mysql) {
@@ -76,6 +77,16 @@ class OrderService
         if (!$created) {
             return;
         }
+
+        Log::info('注文完了', [
+            'sal_no' => $saleNumber,
+            'customer_id' => $customerId,
+            'company' => $customer['company'] ?? null,
+            'tanto' => $customer['tanto'] ?? null,
+            'mail' => $customer['mail'] ?? null,
+            'total' => $total,
+            'items_count' => count($items),
+        ]);
 
         try {
             $body = view('emails.order', [
